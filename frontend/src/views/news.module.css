@@ -1,0 +1,47 @@
+.page.root {
+  align-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: 1080px;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.page .beOnlineNews {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+@media (max-width: 810px) {
+  .page,
+  .root,
+  .beOnlineNews {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 100vh;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+  }
+
+  .beOnlineNews > * {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .beOnlineNews img,
+  .beOnlineNews video {
+    max-width: 100% !important;
+    height: auto;
+    object-fit: contain;
+  }
+}

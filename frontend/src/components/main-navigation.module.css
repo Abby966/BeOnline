@@ -1,0 +1,782 @@
+.mainNavigation.talkToAnEngineer2,
+.mainNavigation .talkToAnEngineer2 {
+  display: block;
+}
+
+.mainNavigation.root {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: min-content;
+  justify-content: space-between;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 16px 40px 16px 40px;
+  position: relative;
+  width: 1200px;
+  --border-bottom-width: 1px;
+  --border-color: rgb(0, 0, 0);
+  --border-left-width: 0px;
+  --border-right-width: 0px;
+  --border-style: solid;
+  --border-top-width: 0px;
+  background-color: rgb(255, 255, 255);
+}
+
+.mainNavigation .video {
+  flex: none;
+  height: 66px;
+  position: relative;
+  width: 251px;
+}
+
+.mainNavigation .navigationLinks {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 48px;
+  height: min-content;
+  justify-content: center;
+  padding: 0px;
+  position: relative;
+  width: min-content;
+}
+
+.mainNavigation .text,
+.mainNavigation .text2,
+.mainNavigation .text3,
+.mainNavigation .text4,
+.mainNavigation .text5,
+.mainNavigation .text6,
+.mainNavigation .text7,
+.mainNavigation .talkText {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre;
+  width: auto;
+}
+
+.mainNavigation .primaryButton {
+  flex: none;
+  height: 36px;
+  position: relative;
+  width: 135px;
+}
+
+.mainNavigation .actionButtons {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 12px;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 0px;
+  position: relative;
+  width: min-content;
+}
+
+.mainNavigation .talkToAnEngineer {
+  align-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: 36px;
+  justify-content: center;
+  padding: 10px 18px 10px 18px;
+  position: relative;
+  text-decoration: none;
+  width: 124px;
+}
+
+
+/* =========================================
+   MOBILE NAVIGATION — CLEAN RESPONSIVE FIX
+   ========================================= */
+
+@media (max-width: 810px) {
+
+  /* Main mobile header */
+  .mainNavigation.phone.root,
+  .mainNavigation.phoneOpen.root {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0;
+    width: 100%;
+    height: auto;
+    min-height: 68px;
+    padding: 10px 16px;
+    box-sizing: border-box;
+    overflow: visible;
+    position: relative;
+    background: #ffffff;
+    z-index: 100;
+  }
+
+  /* Logo */
+  .mainNavigation.phone .video,
+  .mainNavigation.phoneOpen .video {
+    display: block;
+    flex: 1 1 auto;
+    width: auto;
+    max-width: 65%;
+    min-width: 0;
+    height: 46px;
+    position: relative;
+    order: 1;
+  }
+
+  /* Hamburger button */
+  .mainNavigation.phone .mobileMenuToggle,
+  .mainNavigation.phoneOpen .mobileMenuToggle {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 42px;
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+    margin: 0;
+    padding: 0;
+    order: 2;
+    position: relative;
+    z-index: 120;
+    background: #e4f8fa !important;
+    border: 2px solid #159eae !important;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  /* Hamburger icon */
+  .mainNavigation .hamburgerIcon {
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 22px;
+    height: 20px;
+  }
+
+  .mainNavigation .hamburgerIcon span {
+    display: block !important;
+    width: 22px !important;
+    height: 3px !important;
+    min-height: 3px;
+    background: #159eae !important;
+    border-radius: 5px;
+    opacity: 1 !important;
+  }
+
+  .mainNavigation .closeIcon {
+    display: block !important;
+    color: #102e49 !important;
+  }
+
+  /* Hide dropdown content when menu is closed */
+  .mainNavigation.phone .navigationLinks,
+  .mainNavigation.phone .primaryButton,
+  .mainNavigation.phone .actionButtons {
+    display: none !important;
+  }
+
+  /* Expanded navigation links */
+  .mainNavigation.phoneOpen .navigationLinks {
+    display: flex !important;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    order: 3;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    padding: 14px 0 8px;
+    margin: 0;
+    position: relative;
+    background: #ffffff;
+    box-sizing: border-box;
+    z-index: 110;
+  }
+
+  /* Individual navigation links */
+  .mainNavigation.phoneOpen .navigationLinks > * {
+    display: block;
+    width: 100%;
+    padding: 12px 4px;
+    box-sizing: border-box;
+  }
+
+  .mainNavigation.phoneOpen .text,
+  .mainNavigation.phoneOpen .text2,
+  .mainNavigation.phoneOpen .text3,
+  .mainNavigation.phoneOpen .text4,
+  .mainNavigation.phoneOpen .text5,
+  .mainNavigation.phoneOpen .text6,
+  .mainNavigation.phoneOpen .text7 {
+    display: block;
+    width: 100%;
+    height: auto;
+    white-space: normal;
+    text-align: left;
+  }
+
+  /* Become a Partner button */
+  .mainNavigation.phoneOpen .primaryButton {
+    display: flex !important;
+    flex: 0 0 100%;
+    order: 4;
+    width: 100%;
+    max-width: none;
+    height: 44px;
+    min-height: 44px;
+    margin: 8px 0 0;
+    padding: 10px 16px;
+    position: relative !important;
+    inset: auto !important;
+    transform: none !important;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+  }
+
+  .mainNavigation.phoneOpen .primaryButton * {
+    max-width: 100%;
+    white-space: normal !important;
+    text-align: center;
+    overflow-wrap: break-word;
+    font-size: 13px !important;
+  }
+
+  /* Action buttons container */
+  .mainNavigation.phoneOpen .actionButtons {
+    display: flex !important;
+    flex: 0 0 100%;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    order: 5;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+    padding: 10px 0 14px;
+    margin: 0;
+    position: relative !important;
+    inset: auto !important;
+    background: #ffffff;
+    box-sizing: border-box;
+    z-index: 110;
+  }
+
+  /* Talk to an Engineer button */
+  .mainNavigation.phoneOpen .talkToAnEngineer {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    height: auto;
+    padding: 12px 16px;
+    margin: 0;
+    box-sizing: border-box;
+    background: #159eae !important;
+    border-radius: 6px;
+    text-decoration: none;
+  }
+
+  .mainNavigation.phoneOpen .talkText {
+    display: block;
+    width: 100%;
+    white-space: normal !important;
+    text-align: center;
+    overflow-wrap: break-word;
+    font-size: 13px !important;
+  }
+
+  /* Prevent horizontal overflow */
+  .mainNavigation.phone.root,
+  .mainNavigation.phoneOpen.root,
+  .mainNavigation.phoneOpen .navigationLinks,
+  .mainNavigation.phoneOpen .actionButtons {
+    max-width: 100%;
+  }
+
+  .mainNavigation.phoneOpen * {
+    box-sizing: border-box;
+  }
+}
+
+/* =========================================
+   DESKTOP NAVIGATION — PRESERVE EXISTING
+   ========================================= */
+
+@media (min-width: 811px) {
+
+  .mainNavigation .actionButtons {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    margin-left: auto !important;
+    width: max-content !important;
+    flex: 0 0 auto !important;
+  }
+
+  .mainNavigation .primaryButton {
+    width: 125px !important;
+    flex: 0 0 125px !important;
+    margin: 0 !important;
+  }
+
+  .mainNavigation .talkToAnEngineer {
+    width: auto !important;
+    min-width: 90px !important;
+    padding: 8px 10px !important;
+    margin: 0 !important;
+    flex: 0 0 auto !important;
+  }
+}
+@media (min-width: 811px) {
+
+  /* Keep both buttons together on the far right */
+  .mainNavigation .actionButtons {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 2px !important;
+    margin-left: -12px !important;
+    padding: 0 !important;
+    width: max-content !important;
+    flex: 0 0 auto !important;
+  }
+
+  /* Apply for a Job */
+  .mainNavigation .primaryButton {
+    width: 125px !important;
+    flex: 0 0 125px !important;
+    margin: 0 !important;
+  }
+
+  /* Contact Us */
+  .mainNavigation .talkToAnEngineer {
+    width: auto !important;
+    min-width: 90px !important;
+    padding: 8px 10px !important;
+    margin: 0 !important;
+    flex: 0 0 auto !important;
+  }
+
+}
+@media (min-width: 811px) {
+  .mainNavigation .actionButtons {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    margin-left: auto !important;
+    width: max-content !important;
+    flex: 0 0 auto !important;
+  }
+}
+/* MOBILE NAVIGATION: always-visible vertical list, no hamburger */
+@media (max-width: 810px) {
+  .mainNavigation.phone.root,
+  .mainNavigation.phoneOpen.root {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 12px 18px 18px !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Logo */
+  .mainNavigation.phone .video,
+  .mainNavigation.phoneOpen .video {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 190px !important;
+    max-width: 100% !important;
+    height: 52px !important;
+    margin: 0 auto 12px !important;
+  }
+
+  /* Hamburger is removed from the TSX; keep hidden if an old instance remains */
+  .mainNavigation .mobileMenuToggle {
+    display: none !important;
+  }
+
+  /* Always show all navigation links */
+  .mainNavigation.phone .navigationLinks,
+  .mainNavigation.phoneOpen .navigationLinks {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    position: relative !important;
+    box-sizing: border-box !important;
+  }
+
+  .mainNavigation.phone .navigationLinks > *,
+  .mainNavigation.phoneOpen .navigationLinks > * {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 42px !important;
+    padding: 11px 4px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    border-bottom: 1px solid rgba(16, 46, 73, 0.12);
+  }
+
+  .mainNavigation.phone .text,
+  .mainNavigation.phone .text2,
+  .mainNavigation.phone .text3,
+  .mainNavigation.phone .text4,
+  .mainNavigation.phone .text5,
+  .mainNavigation.phone .text6,
+  .mainNavigation.phone .text7,
+  .mainNavigation.phoneOpen .text,
+  .mainNavigation.phoneOpen .text2,
+  .mainNavigation.phoneOpen .text3,
+  .mainNavigation.phoneOpen .text4,
+  .mainNavigation.phoneOpen .text5,
+  .mainNavigation.phoneOpen .text6,
+  .mainNavigation.phoneOpen .text7 {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    white-space: normal !important;
+    text-align: left !important;
+  }
+
+  .mainNavigation.phone .text p,
+  .mainNavigation.phone .text2 p,
+  .mainNavigation.phone .text3 p,
+  .mainNavigation.phone .text4 p,
+  .mainNavigation.phone .text5 p,
+  .mainNavigation.phone .text6 p,
+  .mainNavigation.phone .text7 p,
+  .mainNavigation.phoneOpen .text p,
+  .mainNavigation.phoneOpen .text2 p,
+  .mainNavigation.phoneOpen .text3 p,
+  .mainNavigation.phoneOpen .text4 p,
+  .mainNavigation.phoneOpen .text5 p,
+  .mainNavigation.phoneOpen .text6 p,
+  .mainNavigation.phoneOpen .text7 p {
+    margin: 0 !important;
+  }
+
+  /* Display the two unique action buttons below the links */
+  .mainNavigation.phone .actionButtons,
+  .mainNavigation.phoneOpen .actionButtons {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    width: 100% !important;
+    height: auto !important;
+    padding: 16px 0 0 !important;
+    margin: 0 !important;
+    position: relative !important;
+    box-sizing: border-box !important;
+  }
+
+  .mainNavigation.phone .primaryButton,
+  .mainNavigation.phoneOpen .primaryButton,
+  .mainNavigation.phone .talkToAnEngineer,
+  .mainNavigation.phoneOpen .talkToAnEngineer {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    min-height: 46px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 12px 16px !important;
+    position: relative !important;
+    inset: auto !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+  }
+
+  .mainNavigation.phone .talkText,
+  .mainNavigation.phoneOpen .talkText {
+    width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  .mainNavigation.phone *,
+  .mainNavigation.phoneOpen * {
+    box-sizing: border-box;
+  }
+}
+
+
+/* =========================================================
+   MOBILE NAV: logo | Contact Us | hamburger; expand links
+   ========================================================= */
+
+.mainNavigation .mobileHeaderControls {
+  display: none;
+}
+
+.mainNavigation .mobileContactButton,
+.mainNavigation .desktopContactButton {
+  text-decoration: none;
+}
+
+@media (max-width: 810px) {
+  .mainNavigation.root {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 10px 14px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  .mainNavigation .video {
+    display: block !important;
+    flex: 0 1 38% !important;
+    width: 38% !important;
+    max-width: 155px !important;
+    min-width: 105px !important;
+    height: 44px !important;
+    margin: 0 !important;
+    position: relative !important;
+  }
+
+  .mainNavigation .mobileHeaderControls {
+    display: flex !important;
+    flex: 1 1 62% !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 9px !important;
+    min-width: 0 !important;
+    height: 44px !important;
+    margin: 0 !important;
+  }
+
+  .mainNavigation .mobileContactButton {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 38px !important;
+    padding: 8px 12px !important;
+    border-radius: 7px !important;
+    background: #51a5b8 !important;
+    color: #fff !important;
+    font: 600 13px/1.2 Inter, sans-serif !important;
+    white-space: nowrap !important;
+  }
+
+  .mainNavigation .mobileMenuToggle {
+    display: inline-flex !important;
+    flex: 0 0 42px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    padding: 0 !important;
+    border: 1px solid #159eae !important;
+    border-radius: 8px !important;
+    background: #e4f8fa !important;
+    color: #102e49 !important;
+    cursor: pointer !important;
+  }
+
+  .mainNavigation .hamburgerIcon {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 5px !important;
+    width: 22px !important;
+    height: 20px !important;
+  }
+
+  .mainNavigation .hamburgerIcon span {
+    display: block !important;
+    width: 21px !important;
+    height: 2px !important;
+    min-height: 2px !important;
+    border-radius: 2px !important;
+    background: #159eae !important;
+  }
+
+  .mainNavigation .closeIcon {
+    display: block !important;
+    color: #159eae !important;
+    font: 400 30px/1 Inter, sans-serif !important;
+  }
+
+  /* Closed by default; links appear after tapping the menu button. */
+  .mainNavigation .navigationLinks {
+    display: none !important;
+    flex: 0 0 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 12px 0 0 !important;
+    padding: 6px 0 0 !important;
+    position: relative !important;
+    order: 3 !important;
+    background: #fff !important;
+    overflow: visible !important;
+  }
+
+  .mainNavigation.mobileMenuOpen .navigationLinks {
+    display: flex !important;
+  }
+
+  .mainNavigation .navigationLinks > * {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-height: 44px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 11px 5px !important;
+    box-sizing: border-box !important;
+    border-bottom: 1px solid rgba(16, 46, 73, .12) !important;
+  }
+
+  .mainNavigation .navigationLinks p,
+  .mainNavigation .navigationLinks a {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    color: #102e49 !important;
+    text-align: left !important;
+    white-space: normal !important;
+    text-decoration: none !important;
+  }
+
+  /* Apply for a Job appears only after the menu expands. */
+  .mainNavigation .actionButtons {
+    display: none !important;
+    flex: 0 0 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 12px 0 4px !important;
+    order: 4 !important;
+    gap: 0 !important;
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  .mainNavigation.mobileMenuOpen .actionButtons {
+    display: flex !important;
+  }
+
+  .mainNavigation .actionButtons .primaryButton {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-height: 46px !important;
+    height: auto !important;
+    margin: 0 !important;
+    position: relative !important;
+    inset: auto !important;
+    transform: none !important;
+  }
+
+  /* Contact Us is in the top row on mobile, not duplicated below. */
+  .mainNavigation .desktopContactButton {
+    display: none !important;
+  }
+
+  .mainNavigation .primaryButton,
+  .mainNavigation .actionButtons .primaryButton > * {
+    box-sizing: border-box !important;
+    max-width: 100% !important;
+  }
+
+  .mainNavigation .video,
+  .mainNavigation .mobileHeaderControls,
+  .mainNavigation .navigationLinks,
+  .mainNavigation .actionButtons,
+  .mainNavigation .primaryButton {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+    pointer-events: auto !important;
+  }
+}
+
+@media (min-width: 811px) {
+  .mainNavigation .mobileHeaderControls {
+    display: none !important;
+  }
+  .mainNavigation .navigationLinks {
+    display: flex !important;
+  }
+  .mainNavigation .actionButtons {
+    display: flex !important;
+  }
+  .mainNavigation .desktopContactButton {
+    display: flex !important;
+  }
+}
+

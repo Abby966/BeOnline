@@ -1,0 +1,113 @@
+
+.page.root {
+  width: 100%;
+  min-height: 100vh;
+  height: min-content;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(ellipse at 5% 5%, rgba(39, 133, 255, 0.16), transparent 35%),
+    radial-gradient(ellipse at 95% 35%, rgba(0, 196, 235, 0.13), transparent 32%),
+    linear-gradient(145deg, #f8fbff 0%, #edf5ff 48%, #ffffff 100%);
+}
+
+/* Main full-width project section */
+.page .caseStudiesAwaitingApproval {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  height: min-content;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 6vw 110px;
+  overflow: hidden;
+  background: transparent;
+}
+
+/* Technical grid */
+.page .caseStudiesAwaitingApproval::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(34, 111, 205, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 111, 205, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+/* Ambient blue light */
+.page .caseStudiesAwaitingApproval::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 650px;
+  height: 650px;
+  top: 100px;
+  right: -250px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    rgba(37, 131, 255, 0.17),
+    rgba(42, 192, 236, 0.07) 42%,
+    transparent 70%
+  );
+  filter: blur(20px);
+  animation: ambientGlow 10s ease-in-out infinite alternate;
+}
+
+/* Carousel stays above all background effects */
+.page .projectCarousel {
+  width: 100%;
+  max-width: 1440px;
+  height: auto;
+  flex: none;
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes ambientGlow {
+  from {
+    transform: translate3d(0, 0, 0) scale(0.95);
+    opacity: 0.65;
+  }
+  to {
+    transform: translate3d(-50px, 35px, 0) scale(1.12);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page .caseStudiesAwaitingApproval::after {
+    animation: none;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page .caseStudiesAwaitingApproval {
+    padding: 75px 32px 80px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .page .caseStudiesAwaitingApproval {
+    padding: 55px 20px 65px;
+    min-height: 100vh;
+  }
+
+  .page .projectCarousel {
+    width: 100%;
+  }
+}

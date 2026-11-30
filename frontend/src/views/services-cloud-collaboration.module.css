@@ -1,0 +1,151 @@
+.page.root {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.page .pageIntroduction {
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: var(--token-f2f7fb, #f2f7fb);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 1200px;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 56px 48px 56px 48px;
+  position: relative;
+  width: 100%;
+  will-change: var(--df-will-change-override, transform);
+}
+
+.page .text,
+.page .text2,
+.page .text4,
+.page .howBeOnlineDelivers,
+.page .text8,
+.page .text10,
+.page .text11,
+.page .text12 {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre-wrap;
+  width: 100%;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.page .text3,
+.page .text5,
+.page .text6,
+.page .text7,
+.page .text9 {
+  --df-text-wrap-override: pretty;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+
+.page .keyCapabilities,
+.page .relatedServices {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 1200px;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 56px 48px 56px 48px;
+  position: relative;
+  width: 100%;
+}
+
+.page .technologyPartners {
+  --border-bottom-width: 0px;
+  --border-color: #1265c8;
+  --border-left-width: 0px;
+  --border-right-width: 0px;
+  --border-style: solid;
+  --border-top-width: 3px;
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: var(--token-f2f7fb);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 1200px;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 56px 48px 56px 48px;
+  position: relative;
+  width: 100%;
+}
+
+.page[data-border="true"]::after,
+.page [data-border="true"]::after {
+  content: "";
+  border-width: var(--border-top-width, 0) var(--border-right-width, 0) var(--border-bottom-width, 0) var(--border-left-width, 0);
+  border-color: var(--border-color, none);
+  border-style: var(--border-style, none);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  corner-shape: inherit;
+  pointer-events: none;
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page.root {
+    width: 810px;
+  }
+
+  .page .pageIntroduction,
+  .page .keyCapabilities,
+  .page .technologyPartners,
+  .page .relatedServices {
+    padding: 40px 32px 40px 32px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .page.root {
+    width: 390px;
+  }
+
+  .page .pageIntroduction,
+  .page .keyCapabilities,
+  .page .technologyPartners,
+  .page .relatedServices {
+    padding: 36px 24px 36px 24px;
+  }
+}

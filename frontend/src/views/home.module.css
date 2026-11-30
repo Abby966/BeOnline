@@ -1,0 +1,1545 @@
+.page.cisco2,
+.page .cisco2 {
+  display: block;
+}
+
+.page.root {
+  align-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.page .connectedBusinessIntroduction {
+  align-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: center;
+  max-width: 100%;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 101px 0px 101px 0px;
+  position: relative;
+  width: 100%;
+  z-index: 1;
+  box-sizing: border-box;
+}
+
+.page .waveBackground {
+  bottom: 0px;
+  flex: none;
+  left: 0px;
+  pointer-events: none;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  z-index: 0;
+}
+
+.page .introductionCopy {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 20px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 800px;
+  padding: 0px;
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+.page .text,
+.page .text2 {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre-wrap;
+  width: 100%;
+  will-change: var(--df-will-change-effect-override, transform);
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.page .cyanTechnicalAccent {
+  background-color: #139aa7;
+  border-bottom-left-radius: 1px;
+  border-bottom-right-radius: 1px;
+  border-top-left-radius: 1px;
+  border-top-right-radius: 1px;
+  flex: none;
+  height: 2px;
+  position: relative;
+  width: 84px;
+  will-change: var(--df-will-change-effect-override, transform);
+}
+
+.page .text3 {
+  --df-text-wrap-override: pretty;
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+  will-change: var(--df-will-change-effect-override, transform);
+}
+
+/* Hero subtitle: between headline (48px) and description (~16px) */
+.page .heroSubtitle {
+  margin: 0;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+  font-family: Inter, Arial, sans-serif;
+  font-size: clamp(17px, 2.4vw, 24px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.page .watchVideoModal,
+.page .primaryButton,
+.page .primaryButton2,
+.page .primaryButton3,
+.page .primaryButton4,
+.page .primaryButton5,
+.page .primaryButton6 {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.page .servicesOverview {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+
+.page .globalPresenceMap {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+  max-width: 100%;
+  z-index: 1;
+}
+
+/* =========================================
+   CUSTOMER SHOWCASE
+========================================= */
+
+.page .customerShowcase {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 56px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  padding: 76px 48px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: visible;
+  background: #ffffff;
+  border-top: 1px solid #e5edf3;
+}
+
+/* LEFT CONTENT */
+
+.page .customerIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.page .customerEyebrow {
+  color: #0876c9;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.page .customerHeading {
+  color: #0b263c;
+  font-family: Inter, Arial, sans-serif;
+  font-size: clamp(32px, 3.5vw, 46px);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.page .customerDescription {
+  color: #617181;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.page .moreCustomersButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 13px 24px;
+  min-height: 48px;
+  border-radius: 7px;
+  background: #0876c9;
+  color: #ffffff !important;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.page .moreCustomersButton:hover {
+  background: #065fa3;
+  transform: translateY(-2px);
+}
+
+.page .technologyPartners {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 100%;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 64px 48px 64px 48px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page .technologyPartnerLogoSlider {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 16px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: visible;
+  padding: 8px 0px 44px 0px;
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.page .cisco {
+  --border-bottom-width: 1px;
+  --border-color: #dce6ef;
+  --border-left-width: 1px;
+  --border-right-width: 1px;
+  --border-style: solid;
+  --border-top-width: 1px;
+  align-content: center;
+  align-items: center;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 8px;
+  height: 191px;
+  justify-content: center;
+  padding: 18px;
+  position: relative;
+  text-decoration: none;
+  width: 334px;
+}
+
+.page .fortinet,
+.page .fortinet5 {
+  --border-bottom-width: 1px;
+  --border-color: #dce6ef;
+  --border-left-width: 1px;
+  --border-right-width: 1px;
+  --border-style: solid;
+  --border-top-width: 1px;
+  align-content: center;
+  align-items: center;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 35px;
+  height: 185px;
+  justify-content: center;
+  padding: 18px;
+  position: relative;
+  text-decoration: none;
+  width: 318px;
+}
+
+.page .fortinet2 {
+  --border-bottom-width: 1px;
+  --border-color: #dce6ef;
+  --border-left-width: 1px;
+  --border-right-width: 1px;
+  --border-style: solid;
+  --border-top-width: 1px;
+  align-content: center;
+  align-items: center;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 35px;
+  height: 191px;
+  justify-content: center;
+  padding: 18px;
+  position: relative;
+  text-decoration: none;
+  width: 286px;
+}
+
+.page .fortinet3 {
+  --border-bottom-width: 1px;
+  --border-color: #dce6ef;
+  --border-left-width: 1px;
+  --border-right-width: 1px;
+  --border-style: solid;
+  --border-top-width: 1px;
+  align-content: center;
+  align-items: center;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 35px;
+  height: 191px;
+  justify-content: center;
+  padding: 18px;
+  position: relative;
+  text-decoration: none;
+  width: 266px;
+}
+
+.page .fortinet4 {
+  --border-bottom-width: 1px;
+  --border-color: #dce6ef;
+  --border-left-width: 1px;
+  --border-right-width: 1px;
+  --border-style: solid;
+  --border-top-width: 1px;
+  align-content: center;
+  align-items: center;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 8px;
+  height: 191px;
+  justify-content: center;
+  padding: 18px;
+  position: relative;
+  text-decoration: none;
+  width: 266px;
+}
+
+.page .aboutBeOnline {
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: #f5f6f7;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 100%;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 64px 48px 64px 48px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page .stayConnectedWithBe {
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: #f2f2f2;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 1200px;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 56px 48px 56px 48px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page .finalConsultationInvitation {
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: var(--token-0b263c);
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: 255px;
+  justify-content: flex-start;
+  max-width: 100%;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 64px 48px 64px 48px;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.page .consultationActions {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+  height: min-content;
+  justify-content: flex-start;
+  min-height: 65px;
+  padding: 0px;
+  position: relative;
+  width: 100%;
+}
+
+.page .talkToAnEngineer {
+  align-content: center;
+  align-items: center;
+  background-color: #4999ab;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  box-shadow: 0px 2px 4px undefinedpx rgba(11, 38, 60, 0.12);
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: center;
+  padding: 10px 18px 10px 18px;
+  position: relative;
+  text-decoration: none;
+  width: min-content;
+}
+
+.page .talkText {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre;
+  width: auto;
+}
+
+.page[data-border="true"]::after,
+.page [data-border="true"]::after {
+  content: "";
+  border-width: var(--border-top-width, 0) var(--border-right-width, 0) var(--border-bottom-width, 0) var(--border-left-width, 0);
+  border-color: var(--border-color, none);
+  border-style: var(--border-style, none);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  corner-shape: inherit;
+  pointer-events: none;
+}
+
+/* Tablet */
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page.root {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .page .connectedBusinessIntroduction {
+    align-content: flex-start;
+    align-items: flex-start;
+    max-width: 1200px;
+    padding: 40px 32px 40px 32px;
+  }
+
+  .page .customerShowcase,
+  .page .technologyPartners,
+  .page .stayConnectedWithBe,
+  .page .finalConsultationInvitation {
+    padding: 40px 32px 40px 32px;
+  }
+
+  .page .aboutBeOnline {
+    gap: 76px;
+    padding: 40px 32px 40px 32px;
+  }
+
+  .page .text10 {
+    order: 0;
+  }
+
+  .page .talkToAnEngineer {
+    order: 2;
+  }
+}
+
+/* Mobile */
+@media (max-width: 809.98px) {
+  .page.root {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .page .connectedBusinessIntroduction {
+    align-content: flex-start;
+    align-items: flex-start;
+    gap: 32px;
+    max-width: 100%;
+    padding: 36px 24px 36px 24px;
+  }
+
+  .page .customerShowcase,
+  .page .technologyPartners,
+  .page .aboutBeOnline,
+  .page .finalConsultationInvitation {
+    padding: 36px 24px;
+  }
+
+  .page .stayConnectedWithBe {
+    padding: 36px 24px;
+  }
+
+  .page .globalPresenceMap {
+    width: 100%;
+  }
+
+  .page .introductionCopy {
+    max-width: 100%;
+  }
+
+  .page .consultationActions {
+    flex-wrap: wrap;
+  }
+
+  .page .talkText {
+    white-space: normal;
+  }
+}
+
+/* Prevent media and embedded elements from exceeding their containers */
+.page.root img,
+.page.root video,
+.page.root iframe,
+.page.root svg {
+  max-width: 100%;
+}
+
+/* Watch Video: clean play icon, no shade */
+.page .watchVideoModal {
+  background: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  opacity: 1 !important;
+  border: none !important;
+}
+
+.page .watchVideoModal::before,
+.page .watchVideoModal::after {
+  background: transparent !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+}
+
+.page .watchVideoModal svg {
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* Bottom "Talk to an Engineer" CTA button */
+.page .consultationActions .talkToAnEngineer,
+.page .talkToAnEngineer {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: fit-content !important;
+  min-width: 190px;
+  min-height: 48px !important;
+  height: auto !important;
+  padding: 13px 22px !important;
+  background: #4999ab !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  overflow: visible;
+  text-decoration: none !important;
+  line-height: 1.3 !important;
+  flex: 0 0 auto !important;
+}
+
+.page .talkToAnEngineer .talkText {
+  display: block !important;
+  flex: 0 1 auto !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: normal !important;
+  line-height: 1.3 !important;
+  text-align: center !important;
+}
+
+.page .talkToAnEngineer .talkText p {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  line-height: 1.3 !important;
+  white-space: normal !important;
+}
+
+@media (max-width: 809.98px) {
+  .page .consultationActions .talkToAnEngineer,
+  .page .talkToAnEngineer {
+    min-width: 0;
+    max-width: 100%;
+    min-height: 48px !important;
+    padding: 13px 18px !important;
+  }
+}
+
+/* =========================================
+   HERO ACTION BUTTONS
+========================================= */
+
+.page .heroActions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+  margin-top: 8px;
+  position: relative;
+  z-index: 5;
+}
+
+.page .heroButtonRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* Explore Our Services */
+.page .heroExploreButton {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 52px;
+  padding: 14px 26px;
+  border: 2px solid #0876c9;
+  border-radius: 8px;
+  background: #0876c9;
+  color: #ffffff !important;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.page .heroExploreButton:hover {
+  background: #065fa3;
+  border-color: #065fa3;
+  transform: translateY(-2px);
+}
+
+/* Talk to an Engineer */
+.page .heroContactButton {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 52px;
+  padding: 14px 26px;
+  border: 2px solid #0876c9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #0876c9 !important;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none !important;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.page .heroContactButton:hover {
+  background: #edf7fc;
+  transform: translateY(-2px);
+}
+
+/* Watch a Video: text + play icon, no background */
+.page .heroWatchVideo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.page .heroWatchVideo button {
+  color: #ffffff !important;
+}
+
+.page .heroWatchVideo button span,
+.page .heroWatchVideo button svg {
+  color: #ffffff !important;
+}
+
+.page .heroWatchVideo button:hover {
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+.page .heroWatchVideo button svg {
+  width: 22px;
+  height: 22px;
+}
+
+@media (max-width: 809.98px) {
+  .page .heroActions {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .page .heroButtonRow {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .page .heroExploreButton,
+  .page .heroContactButton {
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 48px;
+    padding: 11px 10px;
+    font-size: 13px;
+    white-space: normal;
+  }
+
+  .page .heroWatchVideo {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .page .heroWatchVideo button {
+    min-height: 44px;
+    padding: 8px 0;
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   COMPANY STATISTICS
+   Motion + counting are driven from home.tsx.
+   No opacity/transform/animation is forced here,
+   so the inline entrance effect can actually run.
+========================================= */
+
+.page .companyStatistics {
+  flex: none;
+  width: 61%;
+  max-width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 10;
+  overflow: visible;
+}
+
+.page #CompanyStatistics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(8px, 2.5vw, 20px);
+  width: 100%;
+  padding: 12px 4px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.page #CompanyStatistics .stat-item {
+  display: block;
+  text-align: center;
+  min-width: 0;
+  padding: 4px 2px;
+  animation: none !important;
+  will-change: transform, opacity;
+}
+
+/* Numbers: white, regular weight, Times New Roman */
+.page #CompanyStatistics .stat-number {
+  display: block;
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: clamp(40px, 5.2vw, 62px) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.02em;
+  line-height: 1.05 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  white-space: nowrap;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* Labels: small, light, spaced capitals */
+.page #CompanyStatistics .stat-label {
+  display: block;
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: clamp(10px, 1.15vw, 13px) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  margin-top: 10px !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.85) !important;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 809.98px) {
+  .page .companyStatistics {
+    width: 100%;
+  }
+
+  .page #CompanyStatistics {
+    gap: 6px;
+  }
+
+  .page #CompanyStatistics .stat-number {
+    font-size: clamp(28px, 8vw, 40px) !important;
+  }
+
+  .page #CompanyStatistics .stat-label {
+    font-size: 9px !important;
+    letter-spacing: 0.14em;
+  }
+}
+
+/* =========================================
+   CUSTOMER LOGO GRID
+========================================= */
+
+.page .customerLogoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: 0;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border: 1px solid #e5edf3;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(11, 38, 60, 0.06);
+}
+
+.page .customerLogoItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 190px;
+  padding: 16px;
+  box-sizing: border-box;
+  border-right: 1px solid #edf1f5;
+  border-bottom: 1px solid #edf1f5;
+}
+
+.page .customerLogoItem img {
+  display: block;
+  width: 95% !important;
+  max-width: 250px !important;
+  height: 95px !important;
+  max-height: 90px !important;
+  object-fit: contain;
+}
+
+.page .customerLogoItem:nth-child(3n) {
+  border-right: none;
+}
+
+.page .customerLogoItem:nth-last-child(-n+3) {
+  border-bottom: none;
+}
+
+/* TABLET */
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page .customerShowcase {
+    gap: 32px;
+    padding: 56px 32px;
+  }
+
+  .page .customerLogoGrid {
+    padding: 14px;
+  }
+
+  .page .customerLogoItem {
+    min-height: 175px;
+    padding: 12px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 809.98px) {
+  .page .customerShowcase {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 44px 24px;
+  }
+
+  .page .customerIntro {
+    max-width: 100%;
+  }
+
+  .page .customerHeading {
+    font-size: 32px;
+  }
+
+  .page .customerDescription {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .page .customerLogoGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 12px;
+  }
+
+  .page .customerLogoItem {
+    min-height: 125px;
+    padding: 10px;
+  }
+
+  .page .customerLogoItem:nth-child(3n) {
+    border-right: 1px solid #edf1f5;
+  }
+
+  .page .customerLogoItem:nth-child(2n) {
+    border-right: none;
+  }
+
+  .page .customerLogoItem:nth-last-child(-n+3) {
+    border-bottom: 1px solid #edf1f5;
+  }
+
+  .page .customerLogoItem:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+}
+
+.page .customerReviewsButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  justify-self: end;
+  margin-top: 12px;
+  padding: 13px 24px;
+  min-height: 46px;
+  border: 1px solid #0876c9;
+  border-radius: 7px;
+  background: #0876c9;
+  color: #ffffff !important;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.page .customerReviewsButton:hover {
+  background: #065fa3;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 809.98px) {
+  .page .customerReviewsButton {
+    justify-self: stretch;
+    margin-top: 12px;
+  }
+}
+
+/* =========================================
+   GLOBAL PRESENCE
+========================================= */
+
+.page .globalPresenceEyebrow {
+  color: #0876c9;
+  font: 700 12px Inter, Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+.page .globalPresenceHeading {
+  margin: 14px 0;
+  color: #102d43;
+  font: 750 clamp(34px, 4vw, 48px) Inter, Arial, sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.page .globalPresenceDescription {
+  max-width: 650px;
+  margin: auto;
+  color: #66798a;
+  font: 400 16px/1.8 Inter, Arial, sans-serif;
+}
+
+.page .realWorldMap {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.page .realMapPin {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  transform: translate(-50%, -50%);
+}
+
+.page .pinDot {
+  position: relative;
+  z-index: 2;
+  width: 12px;
+  height: 12px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #0876c9;
+  box-shadow: 0 0 0 2px #0876c9;
+}
+
+.page .pinPulse {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: rgba(8, 118, 201, 0.35);
+  animation: realPinPulse 2.2s ease-out infinite;
+}
+
+@keyframes realPinPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(3.5);
+    opacity: 0;
+  }
+}
+
+.page .realMapLabel {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 9px 13px;
+  border: 1px solid #dceaf4;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.96);
+  color: #17415f;
+  font: 700 12px Inter, Arial, sans-serif;
+  white-space: nowrap;
+  box-shadow: 0 4px 15px rgba(17, 63, 94, 0.08);
+}
+
+.page .globalMapLegend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin: 15px auto 25px;
+  color: #536c7e;
+  font: 600 13px Inter, Arial, sans-serif;
+}
+
+.page .globalMapLegend span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.page .globalMapLegend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #0876c9;
+}
+
+.page .globalMapFooter {
+  color: #8aa1b2;
+  text-align: center;
+  font: 700 10px Inter, Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+/* =========================================
+   GLOBAL PRESENCE — FULL SCREEN MOTION
+========================================= */
+
+.page .globalPresenceSection {
+  position: relative;
+  isolation: isolate;
+  width: 100vw;
+  max-width: none;
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(125deg, #eaf6ff, #f8fcff, #e3f3ff, #f1faff);
+  background-size: 300% 300%;
+  animation: presenceBackground 18s ease infinite;
+}
+
+.page .globalPresenceHeader {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto 25px;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 55px 20px 10px;
+}
+
+.page .realMapCanvas {
+  position: relative;
+  width: 100%;
+  max-width: 1450px;
+  aspect-ratio: 2048 / 1039;
+  margin: 0 auto;
+  animation: none !important;
+  transform: none !important;
+}
+
+.page .globalMapLegend,
+.page .globalMapFooter {
+  width: 100%;
+  box-sizing: border-box;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.page .presenceAnimatedBackground {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+@keyframes presenceBackground {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.page .presenceGlowOne,
+.page .presenceGlowTwo,
+.page .presenceGlowThree {
+  position: absolute;
+  width: min(65vw, 850px);
+  height: min(65vw, 850px);
+  border-radius: 50%;
+  filter: blur(100px);
+  will-change: transform;
+}
+
+.page .pinUSA {
+  left: 25%;
+  top: 37%;
+}
+
+.page .pinMiddleEast {
+  left: 62%;
+  top: 39%;
+}
+
+.page .pinEthiopia {
+  left: 61%;
+  top: 47%;
+}
+
+@keyframes glowOrbitOne {
+  0% { transform: translate(0, 0) scale(.8); }
+  100% { transform: translate(35vw, 25vh) scale(1.3); }
+}
+
+@keyframes glowOrbitTwo {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-30vw, 20vh) scale(1.35); }
+}
+
+@keyframes glowOrbitThree {
+  0% { transform: translate(0, 0) scale(.8); }
+  100% { transform: translate(20vw, -25vh) scale(1.4); }
+}
+
+.page .presenceGrid {
+  position: absolute;
+  inset: -50%;
+  opacity: .28;
+  background-image:
+    linear-gradient(rgba(20, 115, 190, .11) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 115, 190, .11) 1px, transparent 1px);
+  background-size: 65px 65px;
+  transform: perspective(700px) rotateX(55deg) scale(1.5);
+  transform-origin: center;
+  animation: gridDrift 24s linear infinite;
+}
+
+@keyframes gridDrift {
+  from { background-position: 0 0; }
+  to { background-position: 0 260px; }
+}
+
+.page .presenceAnimatedBackground::before,
+.page .presenceAnimatedBackground::after {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 2px;
+  left: -25%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(0, 145, 255, .05),
+    rgba(0, 145, 255, .65),
+    rgba(80, 210, 255, .2),
+    transparent
+  );
+  box-shadow: 0 0 25px rgba(0, 145, 255, .25);
+}
+
+.page .presenceAnimatedBackground::before {
+  top: 28%;
+  animation: beamOne 9s ease-in-out infinite;
+}
+
+.page .presenceAnimatedBackground::after {
+  top: 72%;
+  animation: beamTwo 12s ease-in-out infinite;
+}
+
+@keyframes beamOne {
+  0%, 100% { transform: translateX(-30%) rotate(-8deg); opacity: 0; }
+  40% { opacity: 1; }
+  60% { transform: translateX(25%) rotate(8deg); opacity: .8; }
+}
+
+@keyframes beamTwo {
+  0%, 100% { transform: translateX(30%) rotate(6deg); opacity: 0; }
+  40% { opacity: .8; }
+  60% { transform: translateX(-25%) rotate(-6deg); opacity: 1; }
+}
+
+.page .presenceParticles {
+  position: absolute;
+  inset: 0;
+}
+
+.page .presenceParticles span {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #078bd5;
+  box-shadow: 0 0 14px 3px rgba(0, 145, 255, .35);
+  animation: particleFlight 10s ease-in-out infinite;
+}
+
+@keyframes particleFlight {
+  0% { transform: translate3d(0, 100px, 0) scale(.4); opacity: 0; }
+  25% { opacity: .8; }
+  70% { opacity: .55; }
+  100% { transform: translate3d(60px, -250px, 0) scale(1.5); opacity: 0; }
+}
+
+.page .globalPresenceHeader,
+.page .realMapCanvas,
+.page .globalMapLegend,
+.page .globalMapFooter {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes mapFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media (max-width: 809.98px) {
+  .page .globalPresenceSection {
+    min-height: 100svh;
+    padding: 55px 15px 40px;
+  }
+
+  .page .globalPresenceHeading {
+    font-size: 31px;
+  }
+
+  .page .globalPresenceDescription {
+    font-size: 14px;
+  }
+
+  .page .realMapCanvas {
+    width: 115%;
+    margin-left: -7.5%;
+  }
+
+  .page .realMapLabel {
+    left: 14px;
+    padding: 6px 8px;
+    font-size: 9px;
+  }
+
+  .page .realMapPin {
+    width: 12px;
+    height: 12px;
+  }
+
+  .page .pinDot {
+    width: 9px;
+    height: 9px;
+  }
+
+  .page .globalMapLegend {
+    gap: 14px;
+    font-size: 11px;
+  }
+
+  .page .globalMapFooter {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .page .presenceGlowOne,
+  .page .presenceGlowTwo,
+  .page .presenceGlowThree {
+    width: 90vw;
+    height: 90vw;
+    filter: blur(75px);
+  }
+
+  .page .presenceGrid {
+    background-size: 42px 42px;
+  }
+}
+
+/* ACCESSIBILITY — map/background motion only */
+@media (prefers-reduced-motion: reduce) {
+  .page .pinPulse,
+  .page .globalPresenceSection,
+  .page .presenceGlowOne,
+  .page .presenceGlowTwo,
+  .page .presenceGlowThree,
+  .page .presenceGrid,
+  .page .presenceAnimatedBackground::before,
+  .page .presenceAnimatedBackground::after,
+  .page .presenceParticles span,
+  .page .realMapCanvas {
+    animation: none !important;
+  }
+}
+
+/* ABOUT SECTION SPACING */
+.text7 {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.text8 {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.text9 {
+  position: relative;
+  margin-bottom: 0;
+}
+/* =========================================
+   SCROLL REVEAL EFFECTS
+   Hidden only after JS arms it, so the page
+   is never blank if scripting fails.
+========================================= */
+
+.page [data-reveal="armed"] {
+  opacity: 0;
+  will-change: opacity, transform, clip-path, filter;
+}
+
+.page [data-reveal="armed"][data-variant="drop"] {
+  clip-path: circle(0% at var(--reveal-origin, 50% 0%));
+}
+
+.page [data-reveal="armed"][data-variant="curtain"] {
+  clip-path: inset(0 0 100% 0);
+}
+
+/* The animation ends with no "forwards" fill, so after it finishes the
+   element returns to its normal state with no clip-path or filter left behind. */
+.page [data-reveal="in"][data-variant="drop"] {
+  animation: revealDrop 1.25s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms) backwards;
+}
+
+.page [data-reveal="in"][data-variant="curtain"] {
+  animation: revealCurtain 1.1s cubic-bezier(0.65, 0, 0.2, 1) var(--reveal-delay, 0ms) backwards;
+}
+
+.page [data-reveal="in"][data-variant="rise"] {
+  animation: revealRise 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms) backwards;
+}
+
+@keyframes revealDrop {
+  0% {
+    opacity: 0;
+    clip-path: circle(0% at var(--reveal-origin, 50% 0%));
+    transform: translateY(28px) scale(1.03);
+    filter: blur(10px);
+  }
+  55% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    clip-path: circle(150% at var(--reveal-origin, 50% 0%));
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes revealCurtain {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(24px);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes revealRise {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+    filter: blur(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page [data-reveal] {
+    animation: none !important;
+    opacity: 1 !important;
+    clip-path: none !important;
+    filter: none !important;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,28 @@
+.primaryButton.component,
+.primaryButton .component {
+  display: block;
+}
+
+.primaryButton.root {
+  align-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: center;
+  padding: 14px 22px 14px 22px;
+  position: relative;
+  text-decoration: none;
+  width: min-content;
+}
+
+.primaryButton .label {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre;
+  width: auto;
+}

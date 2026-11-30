@@ -1,0 +1,36 @@
+.page.root {
+  align-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  min-height: 1080px;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.page .clientsWrap {
+  position: relative;
+  width: 100%;
+}
+
+.page .beOnlineClients {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page.root { width: 810px; }
+}
+
+@media (max-width: 809.98px) {
+  .page.root { width: 390px; }
+}
