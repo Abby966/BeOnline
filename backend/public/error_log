@@ -1,0 +1,240 @@
+[05-Nov-2026 08:32:17 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:15 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:39 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:40 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:43 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:44 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:45 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:33:46 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:34:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:34:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:34:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:34:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:34:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:34:32 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:36:49 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:38:02 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:38:31 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:40:00 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:40:02 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
+[05-Nov-2026 08:40:06 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at /home1/dlywngmy/beonline-backend/config/cors.php:1) in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php:322
+Stack trace:
+#0 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', '/home1/dlywngmy...', 322)
+#2 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(322): header('HTTP/1.0 500 In...', true, 500)
+#3 /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php(401): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 /home1/dlywngmy/beonline-backend/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(ErrorException))
+#8 {main}
+  thrown in /home1/dlywngmy/beonline-backend/vendor/symfony/http-foundation/Response.php on line 322
