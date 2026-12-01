@@ -907,18 +907,22 @@
    CUSTOMER LOGO GRID
 ========================================= */
 
+/* give the logos more room than the text column */
+.page .customerShowcase {
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: 44px;
+}
+
 .page .customerLogoGrid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  align-items: center;
-  justify-items: center;
-  gap: 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2.2vw, 26px);
   width: 100%;
-  padding: 20px;
+  padding: clamp(14px, 2vw, 28px);
   box-sizing: border-box;
   background: #ffffff;
   border: 1px solid #e5edf3;
-  border-radius: 12px;
+  border-radius: 14px;
   box-shadow: 0 8px 30px rgba(11, 38, 60, 0.06);
 }
 
@@ -926,30 +930,53 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
+  aspect-ratio: 1 / 1;
   min-width: 0;
-  min-height: 190px;
-  padding: 16px;
+  padding: 7%;
   box-sizing: border-box;
-  border-right: 1px solid #edf1f5;
-  border-bottom: 1px solid #edf1f5;
+  background: #ffffff;
+  border: 1px solid #edf1f5;
+  border-radius: 12px;
+  overflow: visible; /* logos are never clipped */
+  animation: logoFloat 7s ease-in-out calc(var(--i, 0) * -0.9s) infinite;
+  transition: scale 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* pop-in, staggered, when the section scrolls into view */
+.page [data-reveal="in"] .customerLogoItem {
+  animation:
+    logoPop 0.7s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--i, 0) * 70ms) backwards,
+    logoFloat 7s ease-in-out calc(var(--i, 0) * -0.9s) infinite;
+}
+
+.page .servicesOverview {
+  padding-bottom: 90px;
+  box-sizing: border-box;
+  overflow: visible !important;
 }
 
 .page .customerLogoItem img {
   display: block;
-  width: 95% !important;
-  max-width: 250px !important;
-  height: 95px !important;
-  max-height: 90px !important;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
 }
 
-.page .customerLogoItem:nth-child(3n) {
-  border-right: none;
+@keyframes logoFloat {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -6px; }
 }
 
-.page .customerLogoItem:nth-last-child(-n+3) {
-  border-bottom: none;
+@keyframes logoPop {
+  from { opacity: 0; scale: 0.82; }
+  to { opacity: 1; scale: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page .customerLogoItem,
+  .page [data-reveal="in"] .customerLogoItem {
+    animation: none !important;
+  }
 }
 
 /* TABLET */
@@ -960,12 +987,7 @@
   }
 
   .page .customerLogoGrid {
-    padding: 14px;
-  }
-
-  .page .customerLogoItem {
-    min-height: 175px;
-    padding: 12px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -991,182 +1013,15 @@
   }
 
   .page .customerLogoGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
     padding: 12px;
   }
 
   .page .customerLogoItem {
-    min-height: 125px;
-    padding: 10px;
-  }
-
-  .page .customerLogoItem:nth-child(3n) {
-    border-right: 1px solid #edf1f5;
-  }
-
-  .page .customerLogoItem:nth-child(2n) {
-    border-right: none;
-  }
-
-  .page .customerLogoItem:nth-last-child(-n+3) {
-    border-bottom: 1px solid #edf1f5;
-  }
-
-  .page .customerLogoItem:nth-last-child(-n+2) {
-    border-bottom: none;
+    padding: 6%;
   }
 }
-
-.page .customerReviewsButton {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  justify-self: end;
-  margin-top: 12px;
-  padding: 13px 24px;
-  min-height: 46px;
-  border: 1px solid #0876c9;
-  border-radius: 7px;
-  background: #0876c9;
-  color: #ffffff !important;
-  font-family: Inter, Arial, sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none !important;
-  transition: background 180ms ease, transform 180ms ease;
-}
-
-.page .customerReviewsButton:hover {
-  background: #065fa3;
-  transform: translateY(-2px);
-}
-
-@media (max-width: 809.98px) {
-  .page .customerReviewsButton {
-    justify-self: stretch;
-    margin-top: 12px;
-  }
-}
-
-/* =========================================
-   GLOBAL PRESENCE
-========================================= */
-
-.page .globalPresenceEyebrow {
-  color: #0876c9;
-  font: 700 12px Inter, Arial, sans-serif;
-  letter-spacing: 3px;
-}
-
-.page .globalPresenceHeading {
-  margin: 14px 0;
-  color: #102d43;
-  font: 750 clamp(34px, 4vw, 48px) Inter, Arial, sans-serif;
-  letter-spacing: -1.5px;
-}
-
-.page .globalPresenceDescription {
-  max-width: 650px;
-  margin: auto;
-  color: #66798a;
-  font: 400 16px/1.8 Inter, Arial, sans-serif;
-}
-
-.page .realWorldMap {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.page .realMapPin {
-  position: absolute;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 16px;
-  height: 16px;
-  transform: translate(-50%, -50%);
-}
-
-.page .pinDot {
-  position: relative;
-  z-index: 2;
-  width: 12px;
-  height: 12px;
-  border: 3px solid #fff;
-  border-radius: 50%;
-  background: #0876c9;
-  box-shadow: 0 0 0 2px #0876c9;
-}
-
-.page .pinPulse {
-  position: absolute;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: rgba(8, 118, 201, 0.35);
-  animation: realPinPulse 2.2s ease-out infinite;
-}
-
-@keyframes realPinPulse {
-  0% {
-    transform: scale(0.8);
-    opacity: 0.9;
-  }
-  100% {
-    transform: scale(3.5);
-    opacity: 0;
-  }
-}
-
-.page .realMapLabel {
-  position: absolute;
-  left: 20px;
-  top: 50%;
-  transform: translateY(-50%);
-  padding: 9px 13px;
-  border: 1px solid #dceaf4;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.96);
-  color: #17415f;
-  font: 700 12px Inter, Arial, sans-serif;
-  white-space: nowrap;
-  box-shadow: 0 4px 15px rgba(17, 63, 94, 0.08);
-}
-
-.page .globalMapLegend {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 30px;
-  margin: 15px auto 25px;
-  color: #536c7e;
-  font: 600 13px Inter, Arial, sans-serif;
-}
-
-.page .globalMapLegend span {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-}
-
-.page .globalMapLegend i {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #0876c9;
-}
-
-.page .globalMapFooter {
-  color: #8aa1b2;
-  text-align: center;
-  font: 700 10px Inter, Arial, sans-serif;
-  letter-spacing: 3px;
-}
-
 /* =========================================
    GLOBAL PRESENCE — FULL SCREEN MOTION
 ========================================= */

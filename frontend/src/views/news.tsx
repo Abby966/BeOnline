@@ -152,8 +152,8 @@ const styles = `
 
   .bo-news {
     /* Palette is driven by the Framer controls (bgColor / accent / accent2) */
-    --bg: #12343c;
-    --accent: #33d6c1;
+    --bg: #00adf1d0;
+    --accent: #ffffff;
     --accent2: #e8c47c;
 
     --bg-deep: color-mix(in srgb, var(--bg) 82%, #000);
@@ -166,9 +166,9 @@ const styles = `
     --panel-a: color-mix(in srgb, var(--bg) 78%, #fff 6%);
     --panel-b: color-mix(in srgb, var(--bg) 88%, #000);
 
-    --ink: #f4f8f8;
-    --text: #c3d2d3;
-    --muted: #8fa8aa;
+    --ink: #ffffff;
+    --text: #eaf8fa;
+    --muted: #d3eef2;
     --line: rgba(255,255,255,.11);
     --ease: cubic-bezier(.16, 1, .3, 1);
     --serif: "Times New Roman", Times, "Liberation Serif", serif;
@@ -1837,8 +1837,8 @@ BeOnlineNews.defaultProps = {
   certificateHeight: 320,
   heroImage: "",
   logo: "",
-  bgColor: "#12343c",
-  accent: "#33d6c1",
+  bgColor: "#2BB5C4",
+  accent: "#ffffff",
   accent2: "#e8c47c",
 } as Partial<Props>;
 
@@ -1865,12 +1865,12 @@ addPropertyControls(BeOnlineNews, {
   bgColor: {
     type: ControlType.Color,
     title: "Background",
-    defaultValue: "#12343c",
+    defaultValue: "#2BB5C4",
   },
   accent: {
     type: ControlType.Color,
     title: "Accent",
-    defaultValue: "#33d6c1",
+    defaultValue: "#ffffff",
   },
   accent2: {
     type: ControlType.Color,

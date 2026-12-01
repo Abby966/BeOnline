@@ -1,3 +1,7 @@
+:root {
+  --brand-turquoise: #2BB5C4; /* teal from the logo swoosh */
+}
+
 .page.root {
   align-content: center;
   align-items: center;
@@ -19,7 +23,9 @@
   height: auto;
   position: relative;
   width: 100%;
+  background-color: var(--brand-turquoise);
 }
+
 @media (max-width: 810px) {
   .page,
   .root,
@@ -31,6 +37,10 @@
     min-height: 100vh;
     box-sizing: border-box !important;
     overflow-x: hidden !important;
+  }
+
+  .beOnlineNews {
+    background-color: var(--brand-turquoise) !important;
   }
 
   .beOnlineNews > * {

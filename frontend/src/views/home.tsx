@@ -72,6 +72,109 @@ type HomeContent = {
   final_cta_button_url?: string | null;
 };
 
+/* ===================== CUSTOMERS DATA (EDIT HERE) ===================== */
+
+/**
+ * Paste the image URL of the current Gohbetoch logo here.
+ * It will be swapped for Dashen Bank. Leave "" to keep existing logos untouched.
+ */
+const GOHBETOCH_LOGO_URL = "";
+
+const DASHEN_BANK_LOGO = "/images/customers/dashen-bank.webp";
+
+type Customer = { name: string; src: string };
+
+/** Existing logos (unchanged URLs). */
+const existingCustomerLogos: string[] = [
+  "https://framerusercontent.com/images/57cPfa3mYjO7C6920oqZL6P9gXA.jpg?width=400&height=400",
+  "https://framerusercontent.com/images/19ZlZcsmOyYQ8qFASEMxXbUA.png?width=554&height=554",
+  "https://framerusercontent.com/images/CxWm5RPc9qWWhW1YDEIPZWVL17w.jpg?width=316&height=316",
+  "https://framerusercontent.com/images/SaMAHF9qrenYDxv0J2CK1P4nus.jpg?width=225&height=126",
+  "https://framerusercontent.com/images/nRPRLgkbEW3C6odM86X2oSyaAD0.jpg?width=200&height=200",
+  "https://framerusercontent.com/images/GTBZYZLIdPxnUyxd7PIu1fAe4.jpg?width=447&height=447",
+  "https://framerusercontent.com/images/S07axwjc8onRJ3JMiw3gEt4YZM0.jpg?width=447&height=447",
+  "https://framerusercontent.com/images/KF0hSBr9Bc9kjbGkXzP6cbwxYnM.jpg?width=1024&height=1024",
+  "https://framerusercontent.com/images/vTlhPvTzugMX0PMYSE38yzeXhQ.jpg?width=255&height=146",
+  "https://framerusercontent.com/images/YBlZe1mk2YemrN3Z4jydVU5YTfM.png?width=477&height=419",
+];
+
+const gohbetochMatched =
+  GOHBETOCH_LOGO_URL !== "" && existingCustomerLogos.includes(GOHBETOCH_LOGO_URL);
+
+/** Existing customers, with Gohbetoch replaced by Dashen Bank (when URL is set). */
+const existingCustomers: Customer[] = existingCustomerLogos.map((src, i) =>
+  gohbetochMatched && src === GOHBETOCH_LOGO_URL
+    ? { name: "Dashen Bank", src: DASHEN_BANK_LOGO }
+    : { name: `Customer ${i + 1}`, src },
+);
+
+/** Final order: UNICEF first -> existing -> new middle ones -> last three at the bottom. */
+const allCustomers: Customer[] = [
+  { name: "UNICEF", src: "/images/customers/unicef.webp" },
+  ...existingCustomers,
+  // If Gohbetoch URL isn't set yet, still show Dashen Bank
+  ...(gohbetochMatched ? [] : [{ name: "Dashen Bank", src: DASHEN_BANK_LOGO }]),
+  { name: "Development Bank of Ethiopia", src: "/images/customers/development-bank-of-ethiopia.webp" },
+  { name: "Zemen Bank", src: "/images/customers/zemen-bank.webp" },
+  { name: "Ethiopian Shipping and Logistics", src: "/images/customers/ethiopian-shipping-logistics.webp" },
+  // Last / bottom
+  { name: "Bingham", src: "/images/customers/bingham.webp" },
+  { name: "Bunna Bank", src: "/images/customers/bunna-bank.webp" },
+];
+
+/** Logos to hide. Paste the image URL (or part of it), e.g. "moenco". */
+const REMOVE_CUSTOMER_LOGOS: string[] = [
+  // "paste-moenco-logo-url-here",
+];
+
+const customers: Customer[] = allCustomers.filter(
+  (c) => !REMOVE_CUSTOMER_LOGOS.some((r) => r && c.src.includes(r)),
+);
+
+/** Logo image that fits inside its square tile and falls back to the company name if the file is missing. */
+function CustomerLogo({ name, src }: Customer) {
+  const [failed, setFailed] = React.useState(false);
+
+  if (failed) {
+    return (
+      <span
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          width: "100%",
+          height: "100%",
+          padding: "8px",
+          textAlign: "center",
+          fontSize: "13px",
+          fontWeight: 600,
+          lineHeight: 1.25,
+          color: "rgb(16, 46, 73)",
+        }}
+      >
+        {name}
+      </span>
+    );
+  }
+
+  return (
+    <img
+      src={src}
+      alt={name}
+      loading="lazy"
+      onError={() => setFailed(true)}
+      style={{
+        width: "100%",
+        height: "100%",
+        objectFit: "contain",
+        display: "block",
+      }}
+    />
+  );
+}
+
+/* ====================================================================== */
+
 /** Formats a statistic while preserving its original prefix, separators, decimals, and suffix. */
 const formatAnimatedStat = (rawValue: string, progress: number) => {
   const match = rawValue.match(/^(\D*?)(-?\d[\d,]*(?:\.\d+)?)(\D*)$/);
@@ -736,20 +839,17 @@ const HomePage = React.forwardRef<HTMLDivElement, Props>(function (props, ref) {
                     ))}
                   </div>
                 </div>
-                <div className={styles.globalPresenceHeader}></div>
+                <GlobalPresenceMap
+  heading={homeText("global_presence_title", "Our Global Presence")}
+  description={homeText(
+    "global_presence_description",
+    "Bringing trusted technologies and expertise to businesses across Ethiopia, the Middle East, and the United States.",
+  )}
+  mapWidth={900}
+  style={{ position: "relative", zIndex: 2 }}
+/>
 
-                <div className={styles.realMapCanvas}>
-                  <img
-                    className={styles.realWorldMap}
-                    src="/images/global-presence-map.jpg"
-                    alt="BeOnline global presence"
-                    loading="lazy"
-                  />
-                </div>
-
-                <div className={styles.globalMapFooter}>
-                  LOCAL EXPERTISE. GLOBAL REACH.
-                </div>
+               
               </section>
             </Container>
           </ComponentViewportProvider>
@@ -781,25 +881,15 @@ const HomePage = React.forwardRef<HTMLDivElement, Props>(function (props, ref) {
               </a>
             </div>
 
-            {/* RIGHT: STATIC CUSTOMER LOGO GRID */}
-            <div
-              className={styles.customerLogoGrid}
-              aria-label="BeOnline customers"
-            >
-              {[
-                "https://framerusercontent.com/images/57cPfa3mYjO7C6920oqZL6P9gXA.jpg?width=400&height=400",
-                "https://framerusercontent.com/images/19ZlZcsmOyYQ8qFASEMxXbUA.png?width=554&height=554",
-                "https://framerusercontent.com/images/CxWm5RPc9qWWhW1YDEIPZWVL17w.jpg?width=316&height=316",
-                "https://framerusercontent.com/images/SaMAHF9qrenYDxv0J2CK1P4nus.jpg?width=225&height=126",
-                "https://framerusercontent.com/images/nRPRLgkbEW3C6odM86X2oSyaAD0.jpg?width=200&height=200",
-                "https://framerusercontent.com/images/GTBZYZLIdPxnUyxd7PIu1fAe4.jpg?width=447&height=447",
-                "https://framerusercontent.com/images/S07axwjc8onRJ3JMiw3gEt4YZM0.jpg?width=447&height=447",
-                "https://framerusercontent.com/images/KF0hSBr9Bc9kjbGkXzP6cbwxYnM.jpg?width=1024&height=1024",
-                "https://framerusercontent.com/images/vTlhPvTzugMX0PMYSE38yzeXhQ.jpg?width=255&height=146",
-                "https://framerusercontent.com/images/YBlZe1mk2YemrN3Z4jydVU5YTfM.png?width=477&height=419",
-              ].map((src) => (
-                <div key={src} className={styles.customerLogoItem}>
-                  <img src={src} alt="Customer logo" loading="lazy" />
+            {/* RIGHT: CUSTOMER LOGO GRID */}
+            <div className={styles.customerLogoGrid} aria-label="BeOnline customers">
+              {customers.map((customer, index) => (
+                <div
+                  key={customer.name + customer.src}
+                  className={styles.customerLogoItem}
+                  style={{ "--i": index } as React.CSSProperties}
+                >
+                  <CustomerLogo name={customer.name} src={customer.src} />
                 </div>
               ))}
             </div>

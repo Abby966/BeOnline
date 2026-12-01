@@ -172,7 +172,24 @@ export default function ServicesOverview(
     destination9,
   ];
 
-  const [activeIndex, setActiveIndex] = useState(0);
+  const total = services.length;
+
+  // The strip shows 3 copies of the services. We start in the middle copy and
+  // always move in one direction, then silently jump back by one copy so the
+  // loop is endless and never rewinds across all the cards.
+  const [position, setPosition] = useState(total);
+  const [jumping, setJumping] = useState(false);
+  const activeIndex = position % total;
+
+  const goTo = (index: number) => {
+    setPosition((p) => {
+      let d = index - (p % total);
+      if (d > total / 2) d -= total;
+      if (d < -total / 2) d += total;
+      return p + d;
+    });
+  };
+
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const [viewportWidth, setViewportWidth] = useState(1200);
   const [viewportHeight, setViewportHeight] = useState(800);
@@ -187,11 +204,19 @@ export default function ServicesOverview(
     return () => window.removeEventListener("resize", update);
   }, []);
 
+  // Re-enable animation right after the invisible jump.
+  useEffect(() => {
+    if (!jumping) return;
+    const t = setTimeout(() => setJumping(false), 50);
+    return () => clearTimeout(t);
+  }, [jumping]);
+
+  // Auto-advance
   useEffect(() => {
     if (hoveredIndex !== null) return;
     const timer = setInterval(
       () => {
-        setActiveIndex((i) => (i + 1) % services.length);
+        setPosition((p) => p + 1);
       },
       Math.max(1, interval) * 1000,
     );
@@ -208,8 +233,8 @@ export default function ServicesOverview(
     <section
       style={{
         width: "100vw",
-        height: "100vh",
-        minHeight: 600,
+        height: "auto",
+        minHeight: "max(640px, 100vh)",
         overflow: "hidden",
         position: "relative",
         background,
@@ -217,7 +242,7 @@ export default function ServicesOverview(
         fontFamily: "Inter, Arial, sans-serif",
         boxSizing: "border-box",
         paddingTop: mobile ? 28 : "6vh",
-        paddingBottom: 12,
+        paddingBottom: 84,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
@@ -295,10 +320,16 @@ export default function ServicesOverview(
         />
 
         <motion.div
-          animate={{ x: -(activeIndex * step) }}
-          transition={{
-            duration: speed,
-            ease: "linear",
+          animate={{ x: -(position * step) }}
+          transition={jumping ? { duration: 0 } : { duration: speed, ease: [0.45, 0, 0.2, 1] }}
+          onAnimationComplete={() => {
+            if (position >= total * 2) {
+              setJumping(true);
+              setPosition(position - total);
+            } else if (position < total) {
+              setJumping(true);
+              setPosition(position + total);
+            }
           }}
           style={{
             display: "flex",
@@ -311,7 +342,7 @@ export default function ServicesOverview(
           }}
         >
           {cards.map((item, cardIndex) => {
-            const index = cardIndex % services.length;
+            const index = cardIndex % total;
             const isActive = index === activeIndex;
             const isHovered = hoveredIndex === index;
             const image = images[index];
@@ -323,11 +354,11 @@ export default function ServicesOverview(
                   scale: isActive || isHovered ? 1 : 0.88,
                   opacity: isActive || isHovered ? 1 : 0.78,
                 }}
-                transition={{ duration: 0.12 }}
+                transition={{ duration: 0.5, ease: "easeInOut" }}
                 onHoverStart={() => setHoveredIndex(index)}
                 onHoverEnd={() => setHoveredIndex(null)}
                 onClick={() => {
-                  setActiveIndex(index);
+                  goTo(index);
                   const destination = destinations[index];
                   if (destination) {
                     window.location.assign(destination);
@@ -441,6 +472,8 @@ export default function ServicesOverview(
       {/* Navigation controls */}
       <div
         style={{
+          position: "relative",
+          zIndex: 6,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -450,7 +483,7 @@ export default function ServicesOverview(
         }}
       >
         <button
-          onClick={() => setActiveIndex((i) => (i - 1 + services.length) % services.length)}
+          onClick={() => setPosition((p) => p - 1)}
           style={{
             width: 42,
             height: 42,
@@ -469,7 +502,7 @@ export default function ServicesOverview(
         {services.map((item, index) => (
           <button
             key={item.title}
-            onClick={() => setActiveIndex(index)}
+            onClick={() => goTo(index)}
             aria-label={`Feature ${item.title}`}
             style={{
               width: index === activeIndex ? 25 : 8,
@@ -479,12 +512,13 @@ export default function ServicesOverview(
               borderRadius: 20,
               background: index === activeIndex ? accent : `${accent}55`,
               cursor: "pointer",
+              transition: "width 0.4s ease, background 0.4s ease",
             }}
           />
         ))}
 
         <button
-          onClick={() => setActiveIndex((i) => (i + 1) % services.length)}
+          onClick={() => setPosition((p) => p + 1)}
           style={{
             width: 42,
             height: 42,
@@ -512,8 +546,8 @@ ServicesOverview.defaultProps = {
   accent: "#159EAE",
   cardBackground: "#FFFFFF",
   textColor: "#102E49",
-  interval: 2,
-  speed: 0.25,
+  interval: 4,
+  speed: 0.9,
   cardWidth: 300,
   cardHeight: 350,
   gap: 30,
@@ -557,10 +591,10 @@ addPropertyControls(ServicesOverview, {
   },
   speed: {
     type: ControlType.Number,
-    title: "Slide Speed",
+    title: "Slide Speed (s)",
     min: 0.1,
-    max: 1,
-    step: 0.05,
+    max: 2,
+    step: 0.1,
   },
   cardWidth: {
     type: ControlType.Number,
