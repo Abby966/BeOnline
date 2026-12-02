@@ -102,7 +102,7 @@ if (loading) {
     <main className={styles.page}>
       <header className={styles.intro}>
         <p className={styles.eyebrow}>
-          BEONLINE ICT SOLUTIONS · WHAT WE DO
+          BeOnline ICT SOLUTIONS · WHAT WE DO
         </p>
 
         <h1>Technology that moves your business forward.</h1>

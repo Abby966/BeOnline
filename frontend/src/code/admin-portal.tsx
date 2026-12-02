@@ -1,9 +1,9 @@
-
 "use client";
 
 import * as React from "react";
 import { useEffect, useMemo, useState } from "react";
 import { addPropertyControls, ControlType } from "@/deframer";
+import SubmissionsView from "@/code/admin-submissions";
 import {
   LayoutDashboard,
   BriefcaseBusiness,
@@ -94,6 +94,14 @@ const NAV = [
       { name: "Projects", icon: FolderKanban },
       { name: "Testimonials", icon: MessageSquareQuote },
       { name: "Clients & Sectors", icon: Building2 },
+    ],
+  },
+  {
+    label: "FORM SUBMISSIONS",
+    items: [
+      { name: "Applications", icon: Users },
+      { name: "Contact Messages", icon: Mail },
+      { name: "Partner Inquiries", icon: Handshake },
     ],
   },
 ];
@@ -2826,11 +2834,19 @@ export default function BeOnlineAdmin({ apiBaseUrl, style }: Props) {
             </>
           )}
 
+          {/* FORM SUBMISSIONS: applications, contact messages, partner inquiries */}
+          {(tab === "Applications" || tab === "Contact Messages" || tab === "Partner Inquiries") && (
+            <SubmissionsView kind={tab} base={base} token={token} request={request} notify={notify} />
+          )}
+
           {/* SUBMISSIONS / BACKEND PENDING */}
           {!isKnown &&
             tab !== "Dashboard" &&
             tab !== "Homepage Content" &&
-            tab !== "Gallery" && (
+            tab !== "Gallery" &&
+            tab !== "Applications" &&
+            tab !== "Contact Messages" &&
+            tab !== "Partner Inquiries" && (
               <div className="bo-panel">
                 <div className="bo-panel-head">
                   <h3>{tab}</h3>
@@ -2843,9 +2859,6 @@ export default function BeOnlineAdmin({ apiBaseUrl, style }: Props) {
                   </div>
                   <div style={{ maxWidth: 520, margin: "0 auto", lineHeight: 1.8 }}>
                     {tab === "Job Positions" && "This section will manage job vacancies, descriptions, requirements and publication status."}
-                    {tab === "Applications" && "The public application form is built. The admin API for listing applications, downloading CVs and changing applicant status still needs to be added."}
-                    {tab === "Contact Messages" && "The public contact form is built. Admin listing, viewing and deleting messages still needs its management API."}
-                    {tab === "Partner Inquiries" && "The public partner form is built. Admin listing, viewing and deleting inquiries still needs its management API."}
                   </div>
                 </div>
               </div>
