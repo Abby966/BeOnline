@@ -1,0 +1,1449 @@
+
+/* ==========================================================
+   ABOUT PAGE — BeOnline ICT Solutions
+   One continuous background image across the entire page.
+   Times New Roman typography.
+   ========================================================== */
+
+/* ==========================================================
+   1. PAGE FOUNDATION AND BACKGROUND
+   ========================================================== */
+
+.page.root {
+  --navy: #0a2b5e;
+  --black: #000;
+  --text: #141414;
+  --line: rgba(0, 0, 0, 0.28);
+  --soft-line: rgba(10, 43, 94, 0.22);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --serif: "Times New Roman", Times, "Liberation Serif", serif;
+
+  position: relative !important;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  align-content: center;
+  flex-wrap: nowrap;
+  gap: 0;
+  width: 100%;
+  height: min-content;
+  min-height: 100vh;
+  padding: 0;
+  overflow: visible;
+  background: transparent !important;
+
+  font-family: var(--serif);
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+/* The ONLY page background layer */
+.pageBackground {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image: url("/images/about.jpeg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto;
+  background-attachment: fixed;
+}
+
+/* Keep all actual content above the background */
+.page.root > *:not(.pageBackground) {
+  position: relative;
+  z-index: 1;
+}
+
+/* Document background */
+:global(html),
+:global(body) {
+  background: transparent !important;
+}
+
+/* ==========================================================
+   2. GLOBAL TYPOGRAPHY
+   ========================================================== */
+
+.page,
+.page * {
+  font-family: var(--serif) !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  box-sizing: border-box;
+}
+
+.page :global(.text-section-heading),
+.page :global(.text-card-title),
+.page :global(.text-body),
+.page :global(.link-navigation) {
+  font-family: var(--serif) !important;
+  font-style: normal !important;
+}
+
+.page :global(.text-section-heading),
+.page :global(.text-card-title),
+.page :global(.text-body) {
+  color: var(--black);
+}
+
+/* ==========================================================
+   3. DISABLE OLD DECORATIVE BACKGROUNDS
+   ========================================================== */
+
+.page .heroBg,
+.page .wave,
+.page .wave2,
+.page .ringOuter,
+.page .ringInner,
+.page .softBg,
+.page .softBg2,
+.page .ctaBg,
+.page .orb,
+.page .blob,
+.page .circuit,
+.page .particle,
+.page .sheen,
+.page .liveDot,
+.page .marqueeStar {
+  display: none !important;
+}
+
+/* ==========================================================
+   4. READING PROGRESS
+   ========================================================== */
+
+.progress {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10000 !important;
+  height: 2px;
+  transform-origin: 0 50%;
+  background: var(--navy);
+  pointer-events: none;
+}
+
+/* ==========================================================
+   5. PARTNER BUTTON
+   ========================================================== */
+
+@property --partner-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.partner {
+  z-index: 2147483000 !important;
+  isolation: isolate;
+  position: fixed !important;
+
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  visibility: visible !important;
+  opacity: 1 !important;
+
+  background: linear-gradient(
+    135deg,
+    #102e49 0%,
+    #159eae 100%
+  ) !important;
+
+  background-size: 200% 200% !important;
+  color: #fff !important;
+
+  font-family: var(--serif) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.2px !important;
+
+  border: 1px solid rgba(124, 198, 211, 0.8) !important;
+
+  animation:
+    partnerFloat 3.2s ease-in-out infinite,
+    partnerWiggle 7s ease-in-out 2s infinite,
+    partnerGlow 2.4s ease-in-out infinite,
+    partnerFlow 6s ease-in-out infinite;
+}
+
+.partner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+
+  background: linear-gradient(
+    105deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 70%
+  );
+
+  background-size: 250% 100%;
+  background-repeat: no-repeat;
+  background-position: 170% 0;
+
+  animation: partnerShine 3.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.partner::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  z-index: 2;
+  padding: 3px;
+  border-radius: 50px;
+
+  background: conic-gradient(
+    from var(--partner-angle),
+    transparent 0deg,
+    transparent 240deg,
+    rgba(21, 158, 174, 0.9) 300deg,
+    #7cc6d3 345deg,
+    transparent 360deg
+  );
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  -webkit-mask-composite: xor;
+
+  mask:
+    linear-gradient(#000 0 0) content-box exclude,
+    linear-gradient(#000 0 0);
+
+  animation: partnerOrbit 2.8s linear infinite;
+  pointer-events: none;
+}
+
+.partner span {
+  display: inline-block;
+  font-size: 18px !important;
+  animation: partnerArrow 1.3s ease-in-out infinite;
+}
+
+.partner:hover {
+  background: linear-gradient(
+    135deg,
+    #159eae 0%,
+    #7cc6d3 100%
+  ) !important;
+
+  color: #0b2238 !important;
+  scale: 1.07;
+}
+
+.partner:hover::before,
+.partner:hover::after {
+  animation-duration: 1.2s;
+}
+
+.partner:hover span {
+  animation-duration: 0.7s;
+}
+
+@keyframes partnerFloat {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -6px; }
+}
+
+@keyframes partnerWiggle {
+  0%, 82%, 100% { rotate: 0deg; }
+  86% { rotate: -4deg; }
+  90% { rotate: 4deg; }
+  94% { rotate: -3deg; }
+  97% { rotate: 2deg; }
+}
+
+@keyframes partnerGlow {
+  0%, 100% {
+    box-shadow:
+      0 10px 26px rgba(16, 46, 73, 0.5),
+      0 0 0 0 rgba(21, 158, 174, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 14px 38px rgba(21, 158, 174, 0.6),
+      0 0 0 10px rgba(21, 158, 174, 0);
+  }
+}
+
+@keyframes partnerFlow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes partnerShine {
+  0% { background-position: 170% 0; }
+  50%, 100% { background-position: -70% 0; }
+}
+
+@keyframes partnerOrbit {
+  to { --partner-angle: 360deg; }
+}
+
+@keyframes partnerArrow {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 6px 0; }
+}
+
+/* ==========================================================
+   6. SHARED PAGE STRUCTURE
+   ========================================================== */
+
+.page .whoWeAre,
+.page .missionVisionAndValues,
+.page .visitBeOnline,
+.page .aboutConsultationInvitation,
+.page .marquee {
+  position: relative;
+  z-index: 1;
+  background-color: transparent !important;
+}
+
+/* Glass panels */
+.page .heroCopy,
+.page .glass,
+.page .ctaInner {
+  background: rgba(255, 255, 255, 0.78) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+.page .missionVisionAndValues,
+.page .visitBeOnline {
+  background: rgba(255, 255, 255, 0.38) !important;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+}
+
+/* RichText elements */
+.page .text,
+.page .text2,
+.page .text3,
+.page .text4,
+.page .text5,
+.page .text6,
+.page .text7,
+.page .text8,
+.page .text9,
+.page .text10,
+.page .text11,
+.page .text12,
+.page .text13,
+.page .text14,
+.page .text15 {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre-wrap;
+  width: 100%;
+  min-width: 0;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+/* ==========================================================
+   7. HERO — WHO WE ARE
+   ========================================================== */
+
+.page .whoWeAre {
+  min-height: 100svh;
+  justify-content: center;
+  padding: 150px 48px 120px;
+}
+
+.page .whoWeAre::after {
+  content: "Addis Ababa  —  9.03° N, 38.74° E";
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  translate: 0 -50%;
+  rotate: 180deg;
+  writing-mode: vertical-rl;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  color: var(--black);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.heroGrid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 90px;
+  width: 100%;
+}
+
+.heroCopy {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  padding: clamp(28px, 3.6vw, 56px);
+
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+
+  border-left: 2px solid var(--black);
+}
+
+.heroCopy::before {
+  content: "2010";
+  position: absolute;
+  left: -2px;
+  top: -0.78em;
+  z-index: -1;
+  font-size: clamp(64px, 7vw, 108px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.95);
+  text-shadow: 0 0 40px rgba(10, 43, 94, 0.35);
+  pointer-events: none;
+}
+
+.heroTitle {
+  position: relative;
+  padding-bottom: 24px;
+}
+
+.heroTitle::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: var(--black);
+  animation: lineGrow 1.4s var(--ease) 0.6s forwards;
+}
+
+@keyframes lineGrow {
+  to { width: 96px; }
+}
+
+.page .heroTitle :global(h1) {
+  margin: 0;
+  color: var(--black) !important;
+  font-size: clamp(38px, 4.6vw, 62px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  animation: inkIn 1.3s var(--ease) 0.1s both;
+}
+
+@keyframes inkIn {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+.page .heroText :global(p) {
+  margin: 0 0 18px;
+  color: var(--text) !important;
+  font-size: 19px;
+  line-height: 1.75;
+}
+
+.page .heroText :global(p:last-child) {
+  margin-bottom: 0;
+}
+
+/* ==========================================================
+   8. WHAT WE DO
+   ========================================================== */
+
+.heroVisual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+.glass {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 34px 34px 22px;
+
+  background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid var(--black);
+  border-radius: 0 64px 0 64px;
+}
+
+.glassHead {
+  margin-bottom: 8px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--black);
+  color: var(--black);
+  font-size: 25px;
+}
+
+.capGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.cap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--soft-line);
+  animation: capScan 3.3s ease-in-out infinite;
+}
+
+.cap:last-child {
+  border-bottom: 0;
+}
+
+.cap::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  top: 50%;
+  width: 22px;
+  height: 2px;
+  background: var(--black);
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: capBar 3.3s ease-in-out infinite;
+  animation-delay: inherit;
+}
+
+@keyframes capScan {
+  0%, 18%, 100% { translate: 0 0; }
+  6%, 12% { translate: 12px 0; }
+}
+
+@keyframes capBar {
+  0%, 18%, 100% { transform: scaleX(0); }
+  6%, 12% { transform: scaleX(1); }
+}
+
+.capIcon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: var(--black);
+}
+
+.capIcon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.capLabel {
+  color: var(--black);
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+/* Rotating stamp */
+.stamp {
+  position: absolute;
+  z-index: 3;
+  right: -26px;
+  top: -52px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--black);
+  animation: stampSpin 36s linear infinite;
+}
+
+.stamp text {
+  fill: var(--black);
+  font-family: var(--serif);
+  font-size: 13px;
+}
+
+@keyframes stampSpin {
+  to { rotate: 360deg; }
+}
+
+/* ==========================================================
+   9. MISSION, VISION AND VALUES
+   ========================================================== */
+
+.page .missionVisionAndValues {
+  align-items: stretch;
+  gap: 0;
+  padding: 110px 48px 120px;
+
+  background: rgba(255, 255, 255, 0.48) !important;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+
+  border-block: 1px solid var(--line);
+}
+
+.page .frame,
+.page .frame2,
+.page .frame3 {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 0.8fr) minmax(0, 1.5fr);
+  align-items: start;
+  column-gap: 36px;
+  min-width: 0;
+  height: auto;
+  padding: 46px 0 52px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.page .frame2 {
+  margin-left: clamp(0px, 7vw, 110px);
+}
+
+.page .frame3 {
+  margin-left: clamp(0px, 14vw, 220px);
+}
+
+.page .frame::before,
+.page .frame2::before,
+.page .frame3::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--black);
+  transform-origin: left;
+}
+
+.page .frame::after,
+.page .frame2::after,
+.page .frame3::after {
+  display: none;
+}
+
+@supports (animation-timeline: view()) {
+  .page .frame::before,
+  .page .frame2::before,
+  .page .frame3::before {
+    animation: ruleDraw linear both;
+    animation-timeline: view();
+    animation-range: entry 5% entry 75%;
+  }
+}
+
+@keyframes ruleDraw {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.iconBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 44px;
+  height: 44px;
+  margin-top: 4px;
+  background: none;
+  color: var(--black);
+}
+
+.iconBadge svg {
+  width: 32px;
+  height: 32px;
+}
+
+.page .frame :global(h3),
+.page .frame2 :global(h3),
+.page .frame3 :global(h3) {
+  margin: 0;
+  color: var(--black) !important;
+  font-size: clamp(28px, 2.8vw, 38px);
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.page .frame :global(p),
+.page .frame2 :global(p),
+.page .frame3 :global(p) {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--text) !important;
+  font-size: 19px;
+  line-height: 1.75;
+}
+
+/* ==========================================================
+   10. CORE VALUES MARQUEE
+   ========================================================== */
+
+.marquee {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  padding: 16px 0;
+  color: #fff;
+
+  background:
+    linear-gradient(
+      rgba(10, 43, 94, 0.78),
+      rgba(10, 43, 94, 0.78)
+    ),
+    url("/images/about.jpeg") center / cover no-repeat;
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: marqueeRun 70s linear infinite;
+}
+
+.marqueeItem {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  font-size: clamp(18px, 1.8vw, 26px);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.marqueeItem::after {
+  content: "/";
+  margin: 0 clamp(16px, 2vw, 28px);
+  opacity: 0.35;
+}
+
+.marqueeItem:nth-child(even) {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.85);
+}
+
+@keyframes marqueeRun {
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+/* ==========================================================
+   11. VISIT BEONLINE
+   ========================================================== */
+
+.page .visitBeOnline {
+  gap: 56px;
+  padding: 120px 48px 130px;
+
+  background: rgba(255, 255, 255, 0.48) !important;
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+}
+
+.sectionTitle {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.page .sectionTitle :global(h2) {
+  margin: 0;
+  color: var(--black) !important;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.visitGrid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: stretch;
+  gap: 72px;
+  width: 100%;
+}
+
+.visitGrid .mapWrap {
+  order: -1;
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: 1px solid var(--black);
+}
+
+.contactRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 26px 0;
+  border-bottom: 1px solid var(--soft-line);
+}
+
+.contactIcon {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 2px;
+  background: none;
+  color: var(--black);
+}
+
+.contactIcon::after {
+  display: none;
+}
+
+.contactIcon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.contactBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.page .contactBody :global(p),
+.page .contactBody :global(h3) {
+  margin: 0;
+  color: var(--black) !important;
+  font-size: 19px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.page .contactBody :global(.link-navigation) {
+  color: var(--black) !important;
+  text-decoration: none;
+  background-image: linear-gradient(var(--black), var(--black));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  padding-bottom: 2px;
+  transition: background-size 0.45s var(--ease);
+}
+
+.page .contactBody :global(.link-navigation):hover {
+  background-size: 100% 1px;
+}
+
+/* Map */
+.mapWrap {
+  position: relative;
+  min-width: 0;
+  padding: 0;
+  border: 1px solid var(--black);
+  border-radius: 0;
+  overflow: visible;
+  background: #fff;
+  box-shadow: 14px 14px 0 rgba(10, 43, 94, 0.82);
+}
+
+.mapWrap::before {
+  display: none;
+}
+
+.mapWrap > * {
+  position: relative;
+  z-index: 1;
+}
+
+.page .officeMap {
+  flex: none;
+  height: 100%;
+  min-height: 480px;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #f2f7fb;
+}
+
+/* ==========================================================
+   12. CONSULTATION INVITATION
+   ========================================================== */
+
+.page .aboutConsultationInvitation {
+  align-items: center;
+  padding: 150px 48px 160px;
+  background: transparent !important;
+}
+
+.ctaInner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+  max-width: 980px;
+  padding: clamp(40px, 6vw, 84px) clamp(24px, 5vw, 72px);
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid var(--black);
+}
+
+.ctaTitle {
+  width: 100%;
+}
+
+.page .ctaTitle :global(h2) {
+  margin: 0;
+  color: var(--black) !important;
+  font-size: clamp(32px, 4vw, 50px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-align: center;
+}
+
+.ctaTitle::after {
+  content: "";
+  display: block;
+  width: 200px;
+  height: 10px;
+  margin: 30px auto 0;
+
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='10' viewBox='0 0 40 10'%3E%3Cpath d='M0 5 Q10 0 20 5 T40 5' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x;
+
+  animation: ripple 2.2s linear infinite;
+}
+
+@keyframes ripple {
+  to { background-position: 40px 0; }
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.linkedinLink {
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--black);
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.4s var(--ease), background 0.3s ease;
+}
+
+.linkedinLink:hover {
+  transform: translateY(-3px);
+  background: #eef4fb;
+}
+
+.page .linkedin {
+  --fill: var(--navy);
+  flex: none;
+  height: 24px;
+  position: relative;
+  width: auto;
+}
+
+.page .primaryButton,
+.page .primaryButton3 {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.page .primaryButton2 {
+  flex: none;
+  position: relative;
+  display: block;
+  width: 200px;
+  min-width: 200px;
+  height: 48px;
+}
+
+/* Focus */
+.page a:focus-visible,
+.partner:focus-visible,
+.linkedinLink:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 3px;
+}
+
+/* ==========================================================
+   13. WIDE DESKTOP
+   ========================================================== */
+
+@media (min-width: 1200px) {
+  .page .whoWeAre,
+  .page .missionVisionAndValues,
+  .page .visitBeOnline,
+  .page .aboutConsultationInvitation {
+    padding-left: max(64px, calc((100% - 1280px) / 2));
+    padding-right: max(48px, calc((100% - 1280px) / 2));
+  }
+}
+
+/* ==========================================================
+   14. TABLET
+   ========================================================== */
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page .whoWeAre {
+    padding: 130px 32px 90px 56px;
+    min-height: 0;
+  }
+
+  .page .whoWeAre::after {
+    left: 10px;
+  }
+
+  .page .missionVisionAndValues {
+    padding: 80px 32px 90px;
+  }
+
+  .page .visitBeOnline {
+    padding: 90px 32px 100px;
+    gap: 44px;
+  }
+
+  .page .aboutConsultationInvitation {
+    padding: 110px 32px 120px;
+  }
+
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 64px;
+  }
+
+  .page .frame,
+  .page .frame2,
+  .page .frame3 {
+    grid-template-columns: 38px minmax(0, 1fr);
+    row-gap: 14px;
+  }
+
+  .page .frame :global(p),
+  .page .frame2 :global(p),
+  .page .frame3 :global(p) {
+    grid-column: 2;
+  }
+
+  .visitGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .visitGrid .mapWrap {
+    order: 0;
+  }
+
+  .page .officeMap {
+    min-height: 400px;
+  }
+}
+
+/* ==========================================================
+   15. PHONE
+   ========================================================== */
+
+@media (max-width: 809.98px) {
+  .pageBackground {
+    background-position: center top;
+    background-size: cover;
+  }
+
+  .page .whoWeAre {
+    padding: 100px 22px 70px;
+    min-height: 0;
+  }
+
+  .page .whoWeAre::after {
+    display: none;
+  }
+
+  .page .missionVisionAndValues {
+    padding: 64px 22px 72px;
+  }
+
+  .page .visitBeOnline {
+    padding: 70px 22px 90px;
+    gap: 34px;
+  }
+
+  .page .aboutConsultationInvitation {
+    padding: 80px 18px 100px;
+  }
+
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .heroCopy {
+    padding: 26px 22px;
+  }
+
+  .glass {
+    padding: 24px 20px 14px;
+    border-radius: 0 44px 0 44px;
+  }
+
+  .cap::before {
+    display: none;
+  }
+
+  .stamp {
+    width: 108px;
+    height: 108px;
+    right: -8px;
+    top: -44px;
+  }
+
+  .page .frame,
+  .page .frame2,
+  .page .frame3 {
+    grid-template-columns: 34px minmax(0, 1fr);
+    column-gap: 16px;
+    row-gap: 12px;
+    padding: 34px 0 38px;
+    margin-left: 0;
+  }
+
+  .page .frame :global(p),
+  .page .frame2 :global(p),
+  .page .frame3 :global(p) {
+    grid-column: 1 / -1;
+  }
+
+  .visitGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .visitGrid .mapWrap {
+    order: 0;
+  }
+
+  .contactRow {
+    gap: 16px;
+    padding: 20px 0;
+  }
+
+  .mapWrap {
+    box-shadow: 8px 8px 0 rgba(10, 43, 94, 0.82);
+  }
+
+  .page .officeMap {
+    min-height: 320px;
+  }
+
+  /* Partner button on mobile */
+  .partner {
+    position: fixed !important;
+    top: 18% !important;
+    bottom: auto !important;
+    right: 12px !important;
+    left: auto !important;
+    transform: translateY(-50%) !important;
+
+    padding: 12px 17px !important;
+    font-size: 14px !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* ==========================================================
+   16. MOBILE MISSION, VISION AND VALUES FIX
+   ========================================================== */
+
+@media (max-width: 809.98px) {
+  .page .missionVisionAndValues {
+    width: 100% !important;
+    align-items: stretch !important;
+    box-sizing: border-box !important;
+  }
+
+  .page .frame,
+  .page .frame2,
+  .page .frame3 {
+    display: grid !important;
+    grid-template-columns: 34px minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .page .frame .text3,
+  .page .frame2 .text5,
+  .page .frame3 .text7 {
+    grid-column: 2 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .page .frame .text4,
+  .page .frame2 .text6,
+  .page .frame3 .text8 {
+    grid-column: 1 / -1 !important;
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .page .frame :global(p),
+  .page .frame2 :global(p),
+  .page .frame3 :global(p) {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+    white-space: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+  }
+}
+
+/* ==========================================================
+   17. REDUCED MOTION
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .page *,
+  .page *::before,
+  .page *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .heroTitle::after {
+    width: 96px;
+  }
+
+  .page .heroTitle :global(h1) {
+    clip-path: none;
+  }
+
+  .page .frame::before,
+  .page .frame2::before,
+  .page .frame3::before {
+    transform: none;
+  }
+
+  .partner,
+  .partner::before,
+  .partner::after,
+  .partner span {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .partner::after {
+    display: none;
+  }
+}
+/* =========================================================
+   ABOUT PAGE — REMOVE GREY OVERLAY & IMPROVE READABILITY
+   ========================================================= */
+
+/* Remove grey overlays from the page sections */
+.page .missionVisionAndValues,
+.page .visitBeOnline,
+.page .aboutConsultationInvitation {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Keep the background image clear */
+.pageBackground {
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* Mission, vision and values — clean white glass panels */
+.page .missionVisionAndValues > *,
+.page .missionVisionAndValues .mission,
+.page .missionVisionAndValues .vision,
+.page .missionVisionAndValues .values {
+  background: rgba(255, 255, 255, 0.88) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-color: rgba(10, 43, 94, 0.18);
+}
+
+/* Improve text contrast */
+.page .missionVisionAndValues h2,
+.page .missionVisionAndValues h3,
+.page .missionVisionAndValues p,
+.page .missionVisionAndValues span {
+  color: #101820 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+/* Improve hero text visibility */
+.page .heroCopy,
+.page .glass,
+.page .ctaInner {
+  background: rgba(255, 255, 255, 0.90) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.page .heroCopy h1,
+.page .heroCopy h2,
+.page .heroCopy p,
+.page .glass h2,
+.page .glass h3,
+.page .glass p {
+  color: #101820 !important;
+  opacity: 1 !important;
+}
+
+/* Keep section dividers visible but subtle */
+.page .missionVisionAndValues hr {
+  border-color: rgba(10, 43, 94, 0.25);
+}
+
+/* Ensure all content stays above the background */
+.page.root > *:not(.pageBackground) {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================================
+   FINAL ABOUT PAGE VISUAL ADJUSTMENTS
+   ========================================================= */
+
+/* 1. LARGE YEAR — SINCE 2010 */
+.heroCopy::before {
+  content: "Since 2010" !important;
+  color: #ffffff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  font-size: clamp(42px, 5vw, 76px) !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  white-space: nowrap;
+  left: 0;
+  top: -0.85em;
+  z-index: 1;
+}
+
+/* 2. VISIT BEONLINE — WHITE, CLEAR TEXT */
+.page .visitBeOnline {
+  background: rgba(5, 30, 39, 0.58) !important;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.page .visitBeOnline .sectionTitle,
+.page .visitBeOnline .sectionTitle :global(h2),
+.page .visitBeOnline .contactBody,
+.page .visitBeOnline .contactBody :global(p),
+.page .visitBeOnline .contactBody :global(h3),
+.page .visitBeOnline .contactBody :global(a),
+.page .visitBeOnline .contactIcon {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+}
+
+.page .visitBeOnline .contactList {
+  border-top-color: rgba(255, 255, 255, 0.65);
+}
+
+.page .visitBeOnline .contactRow {
+  border-bottom-color: rgba(255, 255, 255, 0.28);
+}
+
+.page .visitBeOnline .contactBody :global(.link-navigation) {
+  color: #ffffff !important;
+  background-image: linear-gradient(#ffffff, #ffffff);
+}
+
+/* Keep the map readable */
+.page .visitBeOnline .mapWrap {
+  background: #ffffff !important;
+  color: #141414 !important;
+  text-shadow: none !important;
+}
+
+/* 3. PARTNER BUTTON — LIGHT TURQUOISE */
+.partner {
+  background: linear-gradient(
+    135deg,
+    #35c7cf 0%,
+    #159eae 55%,
+    #7cc6d3 100%
+  ) !important;
+
+  background-size: 200% 200% !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+
+  box-shadow:
+    0 8px 24px rgba(10, 90, 105, 0.28),
+    0 0 16px rgba(53, 199, 207, 0.2) !important;
+}
+
+.partner:hover {
+  background: linear-gradient(
+    135deg,
+    #7cc6d3 0%,
+    #35c7cf 100%
+  ) !important;
+  color: #082b35 !important;
+}
+
+/* 4. NAVBAR — RESTORE WHITE BACKGROUND */
+:global([class*="mainNavigation"][class*="root"]) {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+/* Keep the navigation menu as a subtle glass pill */
+:global([class*="mainNavigation"] nav),
+:global([class*="mainNavigation"] ul) {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}

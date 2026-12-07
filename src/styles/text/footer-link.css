@@ -1,0 +1,6 @@
+.link-footer-link-scope .link-footer-link:not(.rich-text-wrapper),
+.link-footer-link-scope .link-footer-link.rich-text-wrapper a {
+  --df-link-hover-text-color: #ffffff;
+  --df-link-text-color: #cddfed;
+  --df-link-text-decoration: none;
+}

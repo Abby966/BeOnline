@@ -1,0 +1,222 @@
+/* =========================================================
+   REVIEWS PAGE: white + BeOnline turquoise
+   Palette: white, mist #f3fbfc, turquoise #159eae, aqua #35c7cf,
+   soft aqua #7cc6d3, navy ink #102e49 (text only).
+
+   Page wrapper only. Everything decorative lives on pseudo-elements,
+   so the reviews component is not touched.
+   ========================================================= */
+
+.page.root {
+  --rv-ink: #102e49;
+  --rv-slate: #3d5a73;
+  --rv-text: #4a6070;
+  --rv-teal: #159eae;
+  --rv-teal-deep: #0e7f8c;
+  --rv-aqua: #35c7cf;
+  --rv-mist: #7cc6d3;
+  --rv-tint: #e6f6f8;
+  --rv-paper: #f3fbfc;
+  --rv-line: rgba(21, 158, 174, 0.18);
+  --rv-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-content: center;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 0px;
+  box-sizing: border-box;
+  overflow-x: clip;
+  overflow-y: visible;
+  color: var(--rv-ink);
+
+  /* turquoise ribbon on top, a soft aqua glow bottom-right,
+     and a white to mist fade underneath */
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(90deg, var(--rv-teal), var(--rv-aqua) 55%, var(--rv-mist)),
+    radial-gradient(60% 40% at 100% 100%, rgba(53, 199, 207, 0.14), transparent 70%),
+    linear-gradient(180deg, #ffffff 0%, var(--rv-paper) 100%);
+  background-size: 100% 4px, 100% 100%, 100% 100%;
+  background-position: top left, 0 0, 0 0;
+  background-repeat: no-repeat;
+}
+
+/* Slow-drifting turquoise aurora behind the top of the page */
+.page.root::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -12%;
+  left: 50%;
+  width: 140%;
+  height: min(900px, 110vh);
+  transform: translateX(-50%);
+  background:
+    radial-gradient(34% 40% at 22% 30%, rgba(53, 199, 207, 0.28), transparent 70%),
+    radial-gradient(30% 36% at 78% 22%, rgba(21, 158, 174, 0.2), transparent 70%),
+    radial-gradient(28% 34% at 55% 60%, rgba(124, 198, 211, 0.24), transparent 70%);
+  filter: blur(20px);
+  pointer-events: none;
+  animation: rvDrift 22s ease-in-out infinite alternate;
+}
+
+/* Fine turquoise dot grid that fades out downwards */
+.page.root::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 640px;
+  background-image: radial-gradient(
+    rgba(21, 158, 174, 0.22) 1.2px,
+    transparent 1.4px
+  );
+  background-size: 28px 28px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+  pointer-events: none;
+}
+
+@keyframes rvDrift {
+  from {
+    transform: translateX(-50%) translate3d(0, 0, 0) scale(1);
+  }
+  to {
+    transform: translateX(-47%) translate3d(0, 24px, 0) scale(1.06);
+  }
+}
+
+/* ---------------------------------------------------------
+   Reviews content container
+   --------------------------------------------------------- */
+
+.page .reviewsPage {
+  flex: 1 1 auto;
+  position: relative;
+  width: 100%;
+  max-width: 1200px; /* keeps the desktop layout capped as before */
+  height: auto;
+  box-sizing: border-box;
+  animation: rvIn 1s var(--rv-ease) 0.1s backwards;
+}
+
+/* Concentric turquoise halo in the top-right corner */
+.page .reviewsPage::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -120px;
+  right: -140px;
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(21, 158, 174, 0.25);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 36px rgba(21, 158, 174, 0.05),
+    0 0 0 80px rgba(53, 199, 207, 0.035);
+  pointer-events: none;
+}
+
+@keyframes rvIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+}
+
+/* Gentle defaults for text inside the reviews component.
+   :where() keeps specificity at zero, so anything the component
+   styles itself always wins. */
+:where(.page .reviewsPage) :where(h1, h2, h3, h4) {
+  color: var(--rv-ink);
+}
+
+:where(.page .reviewsPage) :where(a) {
+  color: var(--rv-teal-deep);
+}
+
+.page.root ::selection {
+  background: rgba(53, 199, 207, 0.3);
+  color: var(--rv-ink);
+}
+
+/* ---------------------------------------------------------
+   Tablet and phone
+   --------------------------------------------------------- */
+
+@media (max-width: 809px) {
+  .page .reviewsPage {
+    max-width: 100%;
+  }
+
+  .page.root::before {
+    height: 620px;
+    filter: blur(14px);
+  }
+
+  .page.root::after {
+    height: 420px;
+    background-size: 22px 22px;
+  }
+
+  .page .reviewsPage::before {
+    top: -80px;
+    right: -120px;
+    width: 260px;
+    height: 260px;
+    box-shadow:
+      0 0 0 24px rgba(21, 158, 174, 0.05),
+      0 0 0 52px rgba(53, 199, 207, 0.035);
+  }
+}
+
+/* ---------------------------------------------------------
+   Reduced motion
+   --------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .page.root::before,
+  .page .reviewsPage {
+    animation: none;
+  }
+}
+.page.root {
+  align-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+  justify-content: flex-start;
+  overflow-x: clip;
+  overflow-y: visible;
+  padding: 0px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.page .reviewsPage {
+  flex: 1 1 auto;
+  height: auto;
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}

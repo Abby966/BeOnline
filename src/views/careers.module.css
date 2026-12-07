@@ -1,0 +1,178 @@
+.page.root {
+  align-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: 1080px;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.page .pageIntroduction {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 16px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 960px;
+  padding: 64px 24px 32px 24px;
+  position: relative;
+  width: 100%;
+}
+
+.page .eyebrow,
+.page .mainHeadline,
+.page .subtitle,
+.page .text,
+.page .text2,
+.page .text3,
+.page .text4 {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre-wrap;
+  width: 100%;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+.page .availablePositions {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 1160px;
+  padding: 32px 24px 48px 24px;
+  position: relative;
+  width: 100%;
+}
+
+.page .positionsGrid {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 9px;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 0px;
+  position: relative;
+  width: 100%;
+}
+
+.page .itSupportEngineerCard {
+  --border-bottom-width: 1px;
+  --border-color: #dce6ef;
+  --border-left-width: 1px;
+  --border-right-width: 1px;
+  --border-style: solid;
+  --border-top-width: 1px;
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: #f2f7fb;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  display: flex;
+  flex: 1 0 0px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 12px;
+  height: min-content;
+  justify-content: flex-start;
+  padding: 28px;
+  position: relative;
+  width: 1px;
+}
+
+.page .jobApplicationForm {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: auto;
+}
+
+.page .jobApplicationFormSection {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 800px;
+  min-height: 941px;
+  padding: 32px 24px 96px 24px;
+  position: relative;
+  width: 100%;
+}
+
+.page[data-border="true"]::after,
+.page [data-border="true"]::after {
+  content: "";
+  border-width: var(--border-top-width, 0) var(--border-right-width, 0) var(--border-bottom-width, 0) var(--border-left-width, 0);
+  border-color: var(--border-color, none);
+  border-style: var(--border-style, none);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  border-radius: inherit;
+  corner-shape: inherit;
+  pointer-events: none;
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page.root {
+    width: 810px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .page.root {
+    width: 390px;
+  }
+
+  .page .pageIntroduction {
+    padding: 40px 16px 20px 16px;
+  }
+
+  .page .availablePositions {
+    padding: 20px 16px 32px 16px;
+  }
+
+  .page .positionsGrid {
+    flex-direction: column;
+  }
+
+  .page .itSupportEngineerCard {
+    flex: none;
+    width: 100%;
+  }
+
+  .page .jobApplicationFormSection {
+    padding: 20px 16px 64px 16px;
+  }
+}

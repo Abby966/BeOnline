@@ -1,0 +1,22 @@
+.page.root {
+  align-content: flex-start;
+  align-items: flex-start;
+  background-color: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 1440px;
+}
+
+.page .beOnlineAdmin {
+  flex: none;
+  height: auto;
+  position: relative;
+  width: 100%;
+}

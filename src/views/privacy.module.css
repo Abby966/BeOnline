@@ -1,0 +1,66 @@
+.page.root {
+  align-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0px;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 0px;
+  position: relative;
+  width: 1200px;
+}
+
+.page .pageIntroduction,
+.page .policyDraft {
+  align-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 24px;
+  height: min-content;
+  justify-content: flex-start;
+  max-width: 1200px;
+  overflow: var(--overflow-clip-fallback, clip);
+  padding: 56px 48px 56px 48px;
+  position: relative;
+  width: 100%;
+}
+
+.page .text,
+.page .text2,
+.page .text3 {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre-wrap;
+  width: 100%;
+  word-break: break-word;
+  word-wrap: break-word;
+}
+
+@media (min-width: 810px) and (max-width: 1199.98px) {
+  .page.root {
+    width: 810px;
+  }
+
+  .page .pageIntroduction,
+  .page .policyDraft {
+    padding: 40px 32px 40px 32px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .page.root {
+    width: 390px;
+  }
+
+  .page .pageIntroduction,
+  .page .policyDraft {
+    padding: 36px 24px 36px 24px;
+  }
+}

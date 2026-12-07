@@ -1,0 +1,690 @@
+/* =========================================
+   BEONLINE MAIN NAVIGATION  (v2 - modern, responsive)
+   ========================================= */
+
+:root {
+  --bo-navy: #102e49;
+  --bo-teal: #159eae;
+  --bo-teal-soft: #51a5b8;
+  --bo-teal-tint: #e4f8fa;
+  --bo-blue: #0b72c9;
+  --bo-border: rgba(16, 46, 73, 0.10);
+  --bo-pad-x: clamp(16px, 3vw, 40px);
+  --bo-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mainNavigation.talkToAnEngineer2,
+.mainNavigation .talkToAnEngineer2 {
+  display: block;
+}
+
+/* -----------------------------------------
+   Bar
+   ----------------------------------------- */
+.mainNavigation.root {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(8px, 1.4vw, 24px);
+  width: 100%;
+  max-width: min(1400px, 100vw);
+  min-width: 0;
+  height: min-content;
+  margin: 0 auto;
+  padding: 10px var(--bo-pad-x);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  overflow: visible;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  backdrop-filter: saturate(180%) blur(14px);
+  border-bottom: 1px solid var(--bo-border);
+  transition: box-shadow 0.3s var(--bo-ease), background 0.3s var(--bo-ease);
+}
+
+/* thin brand-gradient accent along the bottom edge */
+.mainNavigation.root::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--bo-teal), var(--bo-blue), transparent);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+/* -----------------------------------------
+   Links
+   ----------------------------------------- */
+.mainNavigation .navigationLinks {
+  display: flex;
+  flex: 0 1 auto;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  height: min-content;
+  width: min-content;
+  min-width: 0;
+  padding: 4px;
+  position: relative;
+  border-radius: 999px;
+  background: rgba(16, 46, 73, 0.04);
+  border: 1px solid var(--bo-border);
+}
+
+.mainNavigation .text,
+.mainNavigation .text2,
+.mainNavigation .text3,
+.mainNavigation .text4,
+.mainNavigation .text5,
+.mainNavigation .text6,
+.mainNavigation .text7,
+.mainNavigation .talkText {
+  flex: none;
+  height: auto;
+  position: relative;
+  white-space: pre;
+  width: auto;
+}
+
+/* pill hover effect on each link */
+.mainNavigation .navigationLinks > * {
+  position: relative;
+  padding: 7px clamp(8px, 1vw, 14px);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: clamp(13px, 1.05vw, 15px);
+  font-weight: 500;
+  transition: background 0.25s var(--bo-ease), color 0.25s var(--bo-ease),
+    transform 0.25s var(--bo-ease);
+}
+
+.mainNavigation .navigationLinks > *:hover {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(16, 46, 73, 0.10);
+  transform: translateY(-1px);
+}
+
+/* -----------------------------------------
+   Action buttons
+   ----------------------------------------- */
+.mainNavigation .actionButtons {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  height: min-content;
+  width: max-content;
+  margin-left: auto;
+  padding: 0;
+  position: relative;
+}
+
+/* "Apply for a Job" - wrapper stays plain, inner element is the pill */
+.mainNavigation .primaryButton {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: auto;
+  min-width: 0;
+  padding: 0;
+  position: relative;
+  background: none;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.25s var(--bo-ease), box-shadow 0.25s var(--bo-ease);
+}
+
+.mainNavigation .primaryButton > * {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 18px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, var(--bo-teal-soft), var(--bo-teal)) !important;
+  color: #ffffff !important;
+  white-space: nowrap !important;
+}
+
+.mainNavigation .primaryButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(21, 158, 174, 0.28);
+}
+
+/* "Talk to Engineer" - gradient pill */
+.mainNavigation .talkToAnEngineer {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  height: 40px;
+  width: auto;
+  min-width: 0;
+  padding: 0 18px;
+  white-space: nowrap;
+  position: relative;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--bo-teal) 0%, var(--bo-blue) 100%);
+  box-shadow: 0 6px 16px rgba(21, 158, 174, 0.30);
+  transition: transform 0.25s var(--bo-ease), box-shadow 0.25s var(--bo-ease),
+    filter 0.25s var(--bo-ease);
+}
+
+.mainNavigation .talkToAnEngineer:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(11, 114, 201, 0.35);
+  filter: brightness(1.06);
+}
+
+.mainNavigation .talkToAnEngineer:active,
+.mainNavigation .primaryButton:active {
+  transform: translateY(0);
+}
+
+.mainNavigation .mobileHeaderControls {
+  display: none;
+}
+
+.mainNavigation .mobileContactButton,
+.mainNavigation .desktopContactButton {
+  text-decoration: none;
+}
+
+/* Keyboard focus */
+.mainNavigation a:focus-visible,
+.mainNavigation button:focus-visible,
+.mainNavigation .navigationLinks > *:focus-visible {
+  outline: 2px solid var(--bo-teal);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   DESKTOP + TABLET  (811px and up)
+   ========================================= */
+
+@media (min-width: 811px) {
+
+  /* MOVING LOGO - Larger on desktop only */
+  .mainNavigation .video {
+  display: block !important;
+  flex: 0 0 clamp(230px, 23vw, 350px) !important;
+  width: clamp(230px, 23vw, 350px) !important;
+  max-width: 350px !important;
+  min-width: 230px !important;
+  height: 64px !important; /* Keep original height */
+  margin: 0 !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+  .mainNavigation .video video,
+  .mainNavigation .video img,
+  .mainNavigation .video canvas,
+  .mainNavigation .video > * {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+  }
+
+  .mainNavigation .navigationLinks {
+    display: flex !important;
+  }
+
+  .mainNavigation .actionButtons {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    margin-left: auto !important;
+    width: max-content !important;
+    flex: 0 0 auto !important;
+  }
+
+  .mainNavigation .desktopContactButton {
+    display: flex !important;
+  }
+
+  .mainNavigation .mobileHeaderControls {
+    display: none !important;
+  }
+}
+
+
+/* =========================================
+   MOBILE NAVIGATION  (810px and down)
+   ========================================= */
+@media (max-width: 810px) {
+
+  .mainNavigation.root {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 80px !important;
+    padding: 8px 16px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+    z-index: 100;
+  }
+
+  /* MOVING LOGO - MOBILE */
+  .mainNavigation .video {
+    display: block !important;
+    flex: 0 1 58% !important;
+    width: 58% !important;
+    max-width: 250px !important;
+    min-width: 150px !important;
+    height: 68px !important;
+    margin: 0 0 0 -6px !important;
+    position: relative !important;
+    overflow: visible !important;
+  }
+
+  .mainNavigation .video video,
+  .mainNavigation .video img,
+  .mainNavigation .video canvas,
+  .mainNavigation .video > * {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: left center !important;
+  }
+
+  /* Mobile header controls */
+  .mainNavigation .mobileHeaderControls {
+    display: flex !important;
+    flex: 1 1 35% !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 10px !important;
+    min-width: 0 !important;
+    height: 44px !important;
+    margin: 0 !important;
+  }
+
+  .mainNavigation .mobileContactButton {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 40px !important;
+    padding: 8px 16px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #159eae, #0b72c9) !important;
+    box-shadow: 0 4px 12px rgba(21, 158, 174, 0.30) !important;
+    color: #ffffff !important;
+    font: 600 13px/1.2 Inter, sans-serif !important;
+    white-space: nowrap !important;
+  }
+
+  /* Hamburger */
+  .mainNavigation .mobileMenuToggle {
+    display: inline-flex !important;
+    flex: 0 0 44px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 44px !important;
+    min-width: 44px !important;
+    height: 44px !important;
+    padding: 0 !important;
+    border: 1px solid rgba(21, 158, 174, 0.45) !important;
+    border-radius: 12px !important;
+    background: var(--bo-teal-tint) !important;
+    color: var(--bo-navy) !important;
+    cursor: pointer !important;
+    z-index: 120;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  .mainNavigation .mobileMenuToggle:active {
+    transform: scale(0.94);
+  }
+
+  .mainNavigation .hamburgerIcon {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 5px !important;
+    width: 22px !important;
+    height: 20px !important;
+  }
+
+  .mainNavigation .hamburgerIcon span {
+    display: block !important;
+    width: 21px !important;
+    height: 2px !important;
+    min-height: 2px !important;
+    border-radius: 2px !important;
+    background: var(--bo-teal) !important;
+  }
+
+  .mainNavigation .closeIcon {
+    display: block !important;
+    color: var(--bo-teal) !important;
+    font: 400 30px/1 Inter, sans-serif !important;
+  }
+
+  /* Links panel - hidden until menu opens */
+  .mainNavigation .navigationLinks {
+    display: none !important;
+    flex: 0 0 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 4px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 10px 0 0 !important;
+    padding: 8px !important;
+    position: relative !important;
+    order: 3 !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+    border-radius: 18px !important;
+    background: #ffffff !important;
+    border: 1px solid var(--bo-border) !important;
+    box-shadow: 0 12px 28px rgba(16, 46, 73, 0.10) !important;
+  }
+
+  .mainNavigation.mobileMenuOpen .navigationLinks {
+    display: flex !important;
+    animation: boMenuIn 0.28s var(--bo-ease);
+  }
+
+  .mainNavigation .navigationLinks > * {
+    display: block !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-height: 46px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 12px 14px !important;
+    box-sizing: border-box !important;
+    border-radius: 12px !important;
+    border-bottom: 0 !important;
+    font-size: 16px !important;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+
+  .mainNavigation .navigationLinks > *:hover,
+  .mainNavigation .navigationLinks > *:active {
+    background: var(--bo-teal-tint) !important;
+  }
+
+  .mainNavigation .navigationLinks p,
+  .mainNavigation .navigationLinks a {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    color: var(--bo-navy) !important;
+    text-align: left !important;
+    white-space: normal !important;
+    text-decoration: none !important;
+  }
+
+  /* Action buttons - hidden until menu opens */
+  .mainNavigation .actionButtons {
+    display: none !important;
+    flex: 0 0 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 12px 0 6px !important;
+    order: 4 !important;
+    gap: 10px !important;
+    position: relative !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  .mainNavigation.mobileMenuOpen .actionButtons {
+    display: flex !important;
+    animation: boMenuIn 0.28s var(--bo-ease);
+  }
+
+  .mainNavigation .actionButtons .primaryButton {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: 100% !important;
+    min-height: 48px !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 10px 16px !important;
+    position: relative !important;
+    inset: auto !important;
+    transform: none !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Hide desktop contact button on mobile */
+  .mainNavigation .desktopContactButton {
+    display: none !important;
+  }
+
+  .mainNavigation .talkToAnEngineer {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+    height: auto !important;
+    padding: 12px 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  .mainNavigation .talkText {
+    width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  /* Prevent unwanted transformations */
+  .mainNavigation .video,
+  .mainNavigation .mobileHeaderControls,
+  .mainNavigation .navigationLinks,
+  .mainNavigation .actionButtons,
+  .mainNavigation .primaryButton {
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: none !important;
+    pointer-events: auto !important;
+  }
+
+  .mainNavigation * {
+    box-sizing: border-box;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .mainNavigation.root {
+    padding: 6px 12px !important;
+  }
+
+  .mainNavigation .video {
+    min-width: 130px !important;
+    height: 58px !important;
+  }
+
+  .mainNavigation .mobileContactButton {
+    padding: 8px 12px !important;
+    font-size: 12px !important;
+  }
+}
+
+/* =========================================
+   Animation + accessibility
+   ========================================= */
+@keyframes boMenuIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mainNavigation,
+  .mainNavigation * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* =========================================
+   LOGO SIZE - scaled on the media element only (once)
+   Change the scale() numbers to make it bigger/smaller
+   ========================================= */
+.mainNavigation .video video,
+.mainNavigation .video img,
+.mainNavigation .video canvas,
+.mainNavigation .video svg {
+  transform-origin: left center !important;
+}
+
+@media (min-width: 1101px) {
+  .mainNavigation .video video,
+  .mainNavigation .video img,
+  .mainNavigation .video canvas,
+  .mainNavigation .video svg {
+    transform: scale(2.3) !important;
+  }
+}
+
+@media (min-width: 811px) and (max-width: 1100px) {
+  .mainNavigation .video video,
+  .mainNavigation .video img,
+  .mainNavigation .video canvas,
+  .mainNavigation .video svg {
+    transform: scale(1.4) !important;
+  }
+}
+
+@media (max-width: 810px) {
+  .mainNavigation .video video,
+  .mainNavigation .video img,
+  .mainNavigation .video canvas,
+  .mainNavigation .video svg {
+    transform: scale(1.3) !important;
+  }
+}
+
+/* =========================================
+   Clip the scaled logo so its white video background
+   cannot hang below the nav bar over the hero
+   ========================================= */
+.mainNavigation .video {
+  overflow: hidden !important;
+}
+
+/* =========================================
+   MOBILE FIXES (v6)
+   - "Apply for a Job" gets a proper height
+   - "Talk to Engineer" is always visible, fixed at the bottom
+   Keep this block at the very end of the file.
+   ========================================= */
+@media (max-width: 810px) {
+
+  /* backdrop-filter would trap position:fixed children inside the bar */
+  .mainNavigation.root {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background: #ffffff !important;
+  }
+
+  /* let the buttons take part in the bar's layout directly */
+  .mainNavigation .actionButtons,
+  .mainNavigation.mobileMenuOpen .actionButtons {
+    display: contents !important;
+    animation: none !important;
+  }
+
+  /* Apply for a Job: hidden while the menu is closed */
+  .mainNavigation .actionButtons .primaryButton {
+    display: none !important;
+  }
+
+  /* ...and a normal, tappable button when it is open */
+  .mainNavigation.mobileMenuOpen .actionButtons .primaryButton {
+    display: flex !important;
+    order: 4 !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    margin: 10px 0 6px !important;
+    padding: 0 !important;
+  }
+
+  .mainNavigation.mobileMenuOpen .actionButtons .primaryButton > * {
+    height: 100% !important;
+    min-height: 50px !important;
+    font-size: 16px !important;
+  }
+
+  /* Talk to Engineer: always visible, pinned to the bottom of the screen */
+  .mainNavigation .actionButtons .talkToAnEngineer.desktopContactButton {
+    display: flex !important;
+    position: fixed !important;
+    left: 16px !important;
+    right: 16px !important;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 90 !important;
+    width: auto !important;
+    height: 52px !important;
+    min-height: 52px !important;
+    padding: 0 20px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #159eae, #0b72c9) !important;
+    box-shadow: 0 10px 24px rgba(11, 114, 201, 0.35) !important;
+    transform: none !important;
+  }
+
+  .mainNavigation .actionButtons .talkToAnEngineer.desktopContactButton .talkText,
+  .mainNavigation .actionButtons .talkToAnEngineer.desktopContactButton p {
+    font-size: 16px !important;
+    text-align: center !important;
+  }
+
+  /* keep page content from hiding behind the fixed button */
+  :global(body) {
+    padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+  }
+}

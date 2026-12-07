@@ -1,0 +1,7 @@
+.link-navigation-scope .link-navigation:not(.rich-text-wrapper),
+.link-navigation-scope .link-navigation.rich-text-wrapper a {
+  --df-link-current-text-color: var(--token-1265c8);
+  --df-link-hover-text-color: var(--token-1265c8);
+  --df-link-text-color: var(--token-0b263c);
+  --df-link-text-decoration: none;
+}
